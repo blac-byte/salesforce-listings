@@ -1,0 +1,4806 @@
+{
+  "version": "1.0",
+  "totalCount": 960,
+  "firms": [
+    {
+      "name": "CircuitHub",
+      "domain": "circuithub.com",
+      "slug": "circuithub"
+    },
+    {
+      "name": "HireArt",
+      "domain": "hireart.com",
+      "slug": "hireart"
+    },
+    {
+      "name": "Rescale",
+      "domain": "rescale.com",
+      "slug": "rescale"
+    },
+    {
+      "name": "Shoptiques",
+      "domain": "shoptiques.com",
+      "slug": "shoptiques"
+    },
+    {
+      "name": "Apollo",
+      "domain": "apollographql.com",
+      "slug": "apollo"
+    },
+    {
+      "name": "HackerRank",
+      "domain": "hackerrank.com",
+      "slug": "hackerrank"
+    },
+    {
+      "name": "OneSignal",
+      "domain": "onesignal.com",
+      "slug": "onesignal"
+    },
+    {
+      "name": "Streak",
+      "domain": "streak.com",
+      "slug": "streak"
+    },
+    {
+      "name": "Quartzy",
+      "domain": "quartzy.com",
+      "slug": "quartzy"
+    },
+    {
+      "name": "AgileMD",
+      "domain": "agilemd.com",
+      "slug": "agilemd"
+    },
+    {
+      "name": "LeadGenius",
+      "domain": "leadgenius.com",
+      "slug": "leadgenius"
+    },
+    {
+      "name": "MixRank",
+      "domain": "mixrank.com",
+      "slug": "mixrank"
+    },
+    {
+      "name": "Imgix",
+      "domain": "imgix.com",
+      "slug": "imgix"
+    },
+    {
+      "name": "Vidyard",
+      "domain": "vidyard.com",
+      "slug": "vidyard"
+    },
+    {
+      "name": "SingleStore",
+      "domain": "singlestore.com",
+      "slug": "singlestore"
+    },
+    {
+      "name": "Talkable",
+      "domain": "talkable.com",
+      "slug": "talkable"
+    },
+    {
+      "name": "Tremendous",
+      "domain": "tremendous.com",
+      "slug": "tremendous"
+    },
+    {
+      "name": "GOAT Group",
+      "domain": "goatgroup.com",
+      "slug": "goat group"
+    },
+    {
+      "name": "DemandSphere",
+      "domain": "demandsphere.com",
+      "slug": "demandsphere"
+    },
+    {
+      "name": "Docker",
+      "domain": "docker.com",
+      "slug": "docker"
+    },
+    {
+      "name": "inDinero",
+      "domain": "indinero.com",
+      "slug": "indinero"
+    },
+    {
+      "name": "OwnLocal",
+      "domain": "ownlocal.com",
+      "slug": "ownlocal"
+    },
+    {
+      "name": "Mixpanel",
+      "domain": "mixpanel.com",
+      "slug": "mixpanel"
+    },
+    {
+      "name": "Olark",
+      "domain": "olark.com",
+      "slug": "olark"
+    },
+    {
+      "name": "Volantio",
+      "domain": "volantio.com",
+      "slug": "volantio"
+    },
+    {
+      "name": "Poll Everywhere",
+      "domain": "polleverywhere.com",
+      "slug": "poll everywhere"
+    },
+    {
+      "name": "RescueTime",
+      "domain": "rescuetime.com",
+      "slug": "rescuetime"
+    },
+    {
+      "name": "Scribd",
+      "domain": "scribd.com",
+      "slug": "scribd"
+    },
+    {
+      "name": "Rainforest",
+      "domain": "rainforestqa.com",
+      "slug": "rainforest"
+    },
+    {
+      "name": "HealthSherpa",
+      "domain": "healthsherpa.com",
+      "slug": "healthsherpa"
+    },
+    {
+      "name": "Mattermost",
+      "domain": "mattermost.com",
+      "slug": "mattermost"
+    },
+    {
+      "name": "Zentail",
+      "domain": "zentail.com",
+      "slug": "zentail"
+    },
+    {
+      "name": "SmartAsset",
+      "domain": "smartasset.com",
+      "slug": "smartasset"
+    },
+    {
+      "name": "Upwave",
+      "domain": "upwave.com",
+      "slug": "upwave"
+    },
+    {
+      "name": "Submittable",
+      "domain": "submittable.com",
+      "slug": "submittable"
+    },
+    {
+      "name": "Zapier",
+      "domain": "zapier.com",
+      "slug": "zapier"
+    },
+    {
+      "name": "BackerKit",
+      "domain": "backerkit.com",
+      "slug": "backerkit"
+    },
+    {
+      "name": "Benchling",
+      "domain": "benchling.com",
+      "slug": "benchling"
+    },
+    {
+      "name": "Flightfox",
+      "domain": "flightfox.com",
+      "slug": "flightfox"
+    },
+    {
+      "name": "Plivo",
+      "domain": "plivo.com",
+      "slug": "plivo"
+    },
+    {
+      "name": "Padlet",
+      "domain": "padlet.com",
+      "slug": "padlet"
+    },
+    {
+      "name": "Fivetran",
+      "domain": "fivetran.com",
+      "slug": "fivetran"
+    },
+    {
+      "name": "InfluxData",
+      "domain": "influxdata.com",
+      "slug": "influxdata"
+    },
+    {
+      "name": "RADAR",
+      "domain": "goradar.com",
+      "slug": "radar"
+    },
+    {
+      "name": "SimplyInsured",
+      "domain": "simplyinsured.com",
+      "slug": "simplyinsured"
+    },
+    {
+      "name": "Wefunder",
+      "domain": "wefunder.com",
+      "slug": "wefunder"
+    },
+    {
+      "name": "Goldbelly",
+      "domain": "goldbelly.com",
+      "slug": "goldbelly"
+    },
+    {
+      "name": "EasyPost",
+      "domain": "easypost.com",
+      "slug": "easypost"
+    },
+    {
+      "name": "Cratejoy",
+      "domain": "cratejoy.com",
+      "slug": "cratejoy"
+    },
+    {
+      "name": "Panorama Education",
+      "domain": "panoramaed.com",
+      "slug": "panorama education"
+    },
+    {
+      "name": "Lob",
+      "domain": "lob.com",
+      "slug": "lob"
+    },
+    {
+      "name": "True Link",
+      "domain": "truelinkfinancial.com",
+      "slug": "true link"
+    },
+    {
+      "name": "Webflow",
+      "domain": "webflow.com",
+      "slug": "webflow"
+    },
+    {
+      "name": "Ambition",
+      "domain": "ambition.com",
+      "slug": "ambition"
+    },
+    {
+      "name": "CareMessage",
+      "domain": "caremessage.org",
+      "slug": "caremessage"
+    },
+    {
+      "name": "Bellabeat",
+      "domain": "bellabeat.com",
+      "slug": "bellabeat"
+    },
+    {
+      "name": "Cambly",
+      "domain": "cambly.com",
+      "slug": "cambly"
+    },
+    {
+      "name": "Noora Health",
+      "domain": "noorahealth.org",
+      "slug": "noora health"
+    },
+    {
+      "name": "CodeCombat",
+      "domain": "codecombat.com",
+      "slug": "codecombat"
+    },
+    {
+      "name": "MBX",
+      "domain": "mbx.co",
+      "slug": "mbx"
+    },
+    {
+      "name": "PiinPoint",
+      "domain": "piinpoint.com",
+      "slug": "piinpoint"
+    },
+    {
+      "name": "Povio",
+      "domain": "povio.com",
+      "slug": "povio"
+    },
+    {
+      "name": "Snapdocs",
+      "domain": "snapdocs.com",
+      "slug": "snapdocs"
+    },
+    {
+      "name": "Guesty",
+      "domain": "guesty.com",
+      "slug": "guesty"
+    },
+    {
+      "name": "Algolia",
+      "domain": "algolia.com",
+      "slug": "algolia"
+    },
+    {
+      "name": "GBatteries",
+      "domain": "gbatteries.com",
+      "slug": "gbatteries"
+    },
+    {
+      "name": "MixerBox",
+      "domain": "mixerbox.com",
+      "slug": "mixerbox"
+    },
+    {
+      "name": "Dyspatch",
+      "domain": "dyspatch.io",
+      "slug": "dyspatch"
+    },
+    {
+      "name": "Checkr",
+      "domain": "checkr.com",
+      "slug": "checkr"
+    },
+    {
+      "name": "Flaviar",
+      "domain": "flaviar.com",
+      "slug": "flaviar"
+    },
+    {
+      "name": "Protocol Labs",
+      "domain": "protocol.ai",
+      "slug": "protocol labs"
+    },
+    {
+      "name": "Alchemy",
+      "domain": "alchemynano.com",
+      "slug": "alchemy"
+    },
+    {
+      "name": "Permutive",
+      "domain": "permutive.com",
+      "slug": "permutive"
+    },
+    {
+      "name": "PicnicAI",
+      "domain": "picnic.ai",
+      "slug": "picnicai"
+    },
+    {
+      "name": "SFOX",
+      "domain": "sfox.com",
+      "slug": "sfox"
+    },
+    {
+      "name": "Hive",
+      "domain": "hive.co",
+      "slug": "hive"
+    },
+    {
+      "name": "Front",
+      "domain": "front.com",
+      "slug": "front"
+    },
+    {
+      "name": "Helion Energy",
+      "domain": "helionenergy.com",
+      "slug": "helion energy"
+    },
+    {
+      "name": "Qventus",
+      "domain": "qventus.com",
+      "slug": "qventus"
+    },
+    {
+      "name": "Akido Labs",
+      "domain": "akidolabs.com",
+      "slug": "akido labs"
+    },
+    {
+      "name": "Mezmo",
+      "domain": "mezmo.com",
+      "slug": "mezmo"
+    },
+    {
+      "name": "Magic",
+      "domain": "getmagic.com",
+      "slug": "magic"
+    },
+    {
+      "name": "Bright",
+      "domain": "thinkbright.mx",
+      "slug": "bright"
+    },
+    {
+      "name": "Numerion Labs",
+      "domain": "numerionlabs.ai",
+      "slug": "numerion labs"
+    },
+    {
+      "name": "Zeitview",
+      "domain": "zeitview.com",
+      "slug": "zeitview"
+    },
+    {
+      "name": "Bankjoy",
+      "domain": "bankjoy.com",
+      "slug": "bankjoy"
+    },
+    {
+      "name": "Platzi",
+      "domain": "platzi.com",
+      "slug": "platzi"
+    },
+    {
+      "name": "ReadMe",
+      "domain": "readme.com",
+      "slug": "readme"
+    },
+    {
+      "name": "SIRUM",
+      "domain": "sirum.org",
+      "slug": "sirum"
+    },
+    {
+      "name": "Tempo",
+      "domain": "tempo.fit",
+      "slug": "tempo"
+    },
+    {
+      "name": "Makrwatch",
+      "domain": "makrwatch.com",
+      "slug": "makrwatch"
+    },
+    {
+      "name": "Cleanly",
+      "domain": "cleanly.com",
+      "slug": "cleanly"
+    },
+    {
+      "name": "Zenflow",
+      "domain": "zenflow.com",
+      "slug": "zenflow"
+    },
+    {
+      "name": "Replika",
+      "domain": "replika.ai",
+      "slug": "replika"
+    },
+    {
+      "name": "NimbleRx",
+      "domain": "nimblerx.com",
+      "slug": "nimblerx"
+    },
+    {
+      "name": "Mashgin",
+      "domain": "mashgin.com",
+      "slug": "mashgin"
+    },
+    {
+      "name": "Lugg",
+      "domain": "lugg.com",
+      "slug": "lugg"
+    },
+    {
+      "name": "Teleport",
+      "domain": "goteleport.com",
+      "slug": "teleport"
+    },
+    {
+      "name": "Ironclad",
+      "domain": "ironcladapp.com",
+      "slug": "ironclad"
+    },
+    {
+      "name": "New Story",
+      "domain": "newstoryhomes.org",
+      "slug": "new story"
+    },
+    {
+      "name": "Gemnote",
+      "domain": "gemnote.com",
+      "slug": "gemnote"
+    },
+    {
+      "name": "SnapMagic",
+      "domain": "snapmagic.com",
+      "slug": "snapmagic"
+    },
+    {
+      "name": "Heroic Labs",
+      "domain": "heroiclabs.com",
+      "slug": "heroic labs"
+    },
+    {
+      "name": "Reach",
+      "domain": "reachpower.com",
+      "slug": "reach"
+    },
+    {
+      "name": "Tesorio",
+      "domain": "tesorio.com",
+      "slug": "tesorio"
+    },
+    {
+      "name": "Verge Genomics",
+      "domain": "vergegenomics.com",
+      "slug": "verge genomics"
+    },
+    {
+      "name": "Bodyport",
+      "domain": "bodyport.com",
+      "slug": "bodyport"
+    },
+    {
+      "name": "GiveCampus",
+      "domain": "go.givecampus.com",
+      "slug": "givecampus"
+    },
+    {
+      "name": "Zeplin",
+      "domain": "zeplin.io",
+      "slug": "zeplin"
+    },
+    {
+      "name": "Fountain",
+      "domain": "fountain.com",
+      "slug": "fountain"
+    },
+    {
+      "name": "Plate IQ",
+      "domain": "plateiq.com",
+      "slug": "plate iq"
+    },
+    {
+      "name": "Scentbird",
+      "domain": "scentbird.com",
+      "slug": "scentbird"
+    },
+    {
+      "name": "Font Awesome",
+      "domain": "fontawesome.com",
+      "slug": "font awesome"
+    },
+    {
+      "name": "Go1",
+      "domain": "go1.com",
+      "slug": "go1"
+    },
+    {
+      "name": "The Ticket Fairy",
+      "domain": "ticketfairy.com",
+      "slug": "the ticket fairy"
+    },
+    {
+      "name": "TetraScience",
+      "domain": "tetrascience.com",
+      "slug": "tetrascience"
+    },
+    {
+      "name": "Bitmovin",
+      "domain": "bitmovin.com",
+      "slug": "bitmovin"
+    },
+    {
+      "name": "Instawork",
+      "domain": "instawork.com",
+      "slug": "instawork"
+    },
+    {
+      "name": "Eight Sleep",
+      "domain": "eightsleep.com",
+      "slug": "eight sleep"
+    },
+    {
+      "name": "Human Interest",
+      "domain": "humaninterest.com",
+      "slug": "human interest"
+    },
+    {
+      "name": "Mux",
+      "domain": "mux.com",
+      "slug": "mux"
+    },
+    {
+      "name": "Lattice",
+      "domain": "lattice.com",
+      "slug": "lattice"
+    },
+    {
+      "name": "Deepgram",
+      "domain": "deepgram.com",
+      "slug": "deepgram"
+    },
+    {
+      "name": "Chatfuel",
+      "domain": "chatfuel.com",
+      "slug": "chatfuel"
+    },
+    {
+      "name": "GetAccept",
+      "domain": "getaccept.com",
+      "slug": "getaccept"
+    },
+    {
+      "name": "Tovala",
+      "domain": "tovala.com",
+      "slug": "tovala"
+    },
+    {
+      "name": "MagicBus",
+      "domain": "magicbus.io",
+      "slug": "magicbus"
+    },
+    {
+      "name": "Mason",
+      "domain": "bymason.com",
+      "slug": "mason"
+    },
+    {
+      "name": "Outschool",
+      "domain": "outschool.com",
+      "slug": "outschool"
+    },
+    {
+      "name": "Petcube",
+      "domain": "petcube.com",
+      "slug": "petcube"
+    },
+    {
+      "name": "Daily",
+      "domain": "daily.co",
+      "slug": "daily"
+    },
+    {
+      "name": "Focal Systems",
+      "domain": "focal.systems",
+      "slug": "focal systems"
+    },
+    {
+      "name": "Copia",
+      "domain": "gocopia.com",
+      "slug": "copia"
+    },
+    {
+      "name": "PocketSuite",
+      "domain": "pocketsuite.io",
+      "slug": "pocketsuite"
+    },
+    {
+      "name": "Revl",
+      "domain": "revl.com",
+      "slug": "revl"
+    },
+    {
+      "name": "Opentrons",
+      "domain": "opentrons.com",
+      "slug": "opentrons"
+    },
+    {
+      "name": "Castle",
+      "domain": "castle.io",
+      "slug": "castle"
+    },
+    {
+      "name": "Function of Beauty",
+      "domain": "functionofbeauty.com",
+      "slug": "function of beauty"
+    },
+    {
+      "name": "Luciq (formerly Instabug)",
+      "domain": "luciq.ai",
+      "slug": "luciq (formerly instabug)"
+    },
+    {
+      "name": "Podium",
+      "domain": "podium.com",
+      "slug": "podium"
+    },
+    {
+      "name": "Salt Security",
+      "domain": "salt.security",
+      "slug": "salt security"
+    },
+    {
+      "name": "Apollo.io",
+      "domain": "apollo.io",
+      "slug": "apollo.io"
+    },
+    {
+      "name": "Thunkable",
+      "domain": "thunkable.com",
+      "slug": "thunkable"
+    },
+    {
+      "name": "Lynks",
+      "domain": "lynks.com",
+      "slug": "lynks"
+    },
+    {
+      "name": "Gecko Robotics",
+      "domain": "geckorobotics.com",
+      "slug": "gecko robotics"
+    },
+    {
+      "name": "FightCamp",
+      "domain": "joinfightcamp.com",
+      "slug": "fightcamp"
+    },
+    {
+      "name": "Sendbird",
+      "domain": "sendbird.com",
+      "slug": "sendbird"
+    },
+    {
+      "name": "Relativity Space",
+      "domain": "relativityspace.com",
+      "slug": "relativity space"
+    },
+    {
+      "name": "Boom",
+      "domain": "boomsupersonic.com",
+      "slug": "boom"
+    },
+    {
+      "name": "Astranis",
+      "domain": "astranis.com",
+      "slug": "astranis"
+    },
+    {
+      "name": "Lygos",
+      "domain": "lygos.com",
+      "slug": "lygos"
+    },
+    {
+      "name": "Qvin",
+      "domain": "qvin.com",
+      "slug": "qvin"
+    },
+    {
+      "name": "Vetcove",
+      "domain": "vetcove.com",
+      "slug": "vetcove"
+    },
+    {
+      "name": "Joy",
+      "domain": "withjoy.com",
+      "slug": "joy"
+    },
+    {
+      "name": "Raptor Maps",
+      "domain": "raptormaps.com",
+      "slug": "raptor maps"
+    },
+    {
+      "name": "Rose Rocket",
+      "domain": "roserocket.com",
+      "slug": "rose rocket"
+    },
+    {
+      "name": "Instrumentl",
+      "domain": "instrumentl.com",
+      "slug": "instrumentl"
+    },
+    {
+      "name": "Nova Credit",
+      "domain": "novacredit.com",
+      "slug": "nova credit"
+    },
+    {
+      "name": "OneChronos",
+      "domain": "onechronos.com",
+      "slug": "onechronos"
+    },
+    {
+      "name": "The Flex Company",
+      "domain": "flexfits.com",
+      "slug": "the flex company"
+    },
+    {
+      "name": "Women Who Code",
+      "domain": "womenwhocode.com",
+      "slug": "women who code"
+    },
+    {
+      "name": "Multiply Labs",
+      "domain": "multiplylabs.com",
+      "slug": "multiply labs"
+    },
+    {
+      "name": "New Incentives",
+      "domain": "newincentives.org",
+      "slug": "new incentives"
+    },
+    {
+      "name": "Legalist",
+      "domain": "legalist.com",
+      "slug": "legalist"
+    },
+    {
+      "name": "HiOperator",
+      "domain": "hioperator.com",
+      "slug": "hioperator"
+    },
+    {
+      "name": "GoGoGrandparent",
+      "domain": "gogograndparent.com",
+      "slug": "gogograndparent"
+    },
+    {
+      "name": "Squire Technologies",
+      "domain": "getsquire.com",
+      "slug": "squire technologies"
+    },
+    {
+      "name": "Athelas",
+      "domain": "athelas.com",
+      "slug": "athelas"
+    },
+    {
+      "name": "Validere",
+      "domain": "validere.com",
+      "slug": "validere"
+    },
+    {
+      "name": "Curtsy",
+      "domain": "curtsyapp.com",
+      "slug": "curtsy"
+    },
+    {
+      "name": "SmartPath",
+      "domain": "joinsmartpath.com",
+      "slug": "smartpath"
+    },
+    {
+      "name": "Ready Education",
+      "domain": "readyeducation.com",
+      "slug": "ready education"
+    },
+    {
+      "name": "Circa",
+      "domain": "circa.co",
+      "slug": "circa"
+    },
+    {
+      "name": "Scale AI",
+      "domain": "scale.com",
+      "slug": "scale ai"
+    },
+    {
+      "name": "Yoshi Mobility",
+      "domain": "yoshimobility.com",
+      "slug": "yoshi mobility"
+    },
+    {
+      "name": "People.ai",
+      "domain": "people.ai",
+      "slug": "people.ai"
+    },
+    {
+      "name": "Elemeno Health",
+      "domain": "elemenohealth.com",
+      "slug": "elemeno health"
+    },
+    {
+      "name": "Expo",
+      "domain": "expo.dev",
+      "slug": "expo"
+    },
+    {
+      "name": "ClassDojo",
+      "domain": "classdojo.com",
+      "slug": "classdojo"
+    },
+    {
+      "name": "Speak",
+      "domain": "speak.com",
+      "slug": "speak"
+    },
+    {
+      "name": "Rippling",
+      "domain": "rippling.com",
+      "slug": "rippling"
+    },
+    {
+      "name": "Extern",
+      "domain": "extern.com",
+      "slug": "extern"
+    },
+    {
+      "name": "REZI",
+      "domain": "rentrezi.com",
+      "slug": "rezi"
+    },
+    {
+      "name": "Ledger Investing",
+      "domain": "ledgerinvesting.com",
+      "slug": "ledger investing"
+    },
+    {
+      "name": "Clipboard",
+      "domain": "clipboardworks.com",
+      "slug": "clipboard"
+    },
+    {
+      "name": "RankScience",
+      "domain": "rankscience.com",
+      "slug": "rankscience"
+    },
+    {
+      "name": "Ambient.ai",
+      "domain": "ambient.ai",
+      "slug": "ambient.ai"
+    },
+    {
+      "name": "Snappr",
+      "domain": "snappr.com",
+      "slug": "snappr"
+    },
+    {
+      "name": "Mednet",
+      "domain": "themednet.org",
+      "slug": "mednet"
+    },
+    {
+      "name": "Veryfi, Inc.",
+      "domain": "veryfi.com",
+      "slug": "veryfi, inc."
+    },
+    {
+      "name": "Tolemi",
+      "domain": "tolemi.com",
+      "slug": "tolemi"
+    },
+    {
+      "name": "Collectly",
+      "domain": "collectly.co",
+      "slug": "collectly"
+    },
+    {
+      "name": "Bulk MRO Industrial Supply",
+      "domain": "bulkmro.com",
+      "slug": "bulk mro industrial supply"
+    },
+    {
+      "name": "Solugen",
+      "domain": "solugen.com",
+      "slug": "solugen"
+    },
+    {
+      "name": "Plane",
+      "domain": "plane.com",
+      "slug": "plane"
+    },
+    {
+      "name": "Reliance Health",
+      "domain": "getreliancehealth.com",
+      "slug": "reliance health"
+    },
+    {
+      "name": "AON3D",
+      "domain": "aon3d.com",
+      "slug": "aon3d"
+    },
+    {
+      "name": "BIOS Health",
+      "domain": "bios.health",
+      "slug": "bios health"
+    },
+    {
+      "name": "NanoNets",
+      "domain": "nanonets.com",
+      "slug": "nanonets"
+    },
+    {
+      "name": "Faire",
+      "domain": "faire.com",
+      "slug": "faire"
+    },
+    {
+      "name": "Ridecell",
+      "domain": "ridecell.com",
+      "slug": "ridecell"
+    },
+    {
+      "name": "The Centre for Effective Altruism",
+      "domain": "effectivealtruism.org",
+      "slug": "the centre for effective altruism"
+    },
+    {
+      "name": "Lively, Inc.",
+      "domain": "livelyme.com",
+      "slug": "lively, inc."
+    },
+    {
+      "name": "Helix Nanotechnologies",
+      "domain": "helixnano.com",
+      "slug": "helix nanotechnologies"
+    },
+    {
+      "name": "Retool",
+      "domain": "retool.com",
+      "slug": "retool"
+    },
+    {
+      "name": "ACLU",
+      "domain": "aclu.org",
+      "slug": "aclu"
+    },
+    {
+      "name": "Jerry",
+      "domain": "jerry.ai",
+      "slug": "jerry"
+    },
+    {
+      "name": "Skyways",
+      "domain": "skyways.com",
+      "slug": "skyways"
+    },
+    {
+      "name": "Long Term Stock Exchange",
+      "domain": "ltse.com",
+      "slug": "long term stock exchange"
+    },
+    {
+      "name": "Nobell Foods",
+      "domain": "nobellfoods.com",
+      "slug": "nobell foods"
+    },
+    {
+      "name": "VergeSense",
+      "domain": "vergesense.com",
+      "slug": "vergesense"
+    },
+    {
+      "name": "Bloom Institute of Technology",
+      "domain": "bloomtech.com",
+      "slug": "bloom institute of technology"
+    },
+    {
+      "name": "UpCodes",
+      "domain": "up.codes",
+      "slug": "upcodes"
+    },
+    {
+      "name": "Standard AI",
+      "domain": "standard.ai",
+      "slug": "standard ai"
+    },
+    {
+      "name": "Roofr",
+      "domain": "roofr.com",
+      "slug": "roofr"
+    },
+    {
+      "name": "Nimble",
+      "domain": "hirenimble.com",
+      "slug": "nimble"
+    },
+    {
+      "name": "Flock Safety",
+      "domain": "flocksafety.com",
+      "slug": "flock safety"
+    },
+    {
+      "name": "Relationship Hero",
+      "domain": "relationshiphero.com",
+      "slug": "relationship hero"
+    },
+    {
+      "name": "Advano",
+      "domain": "advano.io",
+      "slug": "advano"
+    },
+    {
+      "name": "Prelim",
+      "domain": "prelim.com",
+      "slug": "prelim"
+    },
+    {
+      "name": "Upfort",
+      "domain": "upfort.com",
+      "slug": "upfort"
+    },
+    {
+      "name": "Rabbet",
+      "domain": "rabbet.com",
+      "slug": "rabbet"
+    },
+    {
+      "name": "Cairns Health",
+      "domain": "cairns.ai",
+      "slug": "cairns health"
+    },
+    {
+      "name": "Pyka",
+      "domain": "flypyka.com",
+      "slug": "pyka"
+    },
+    {
+      "name": "Flowspace",
+      "domain": "flow.space",
+      "slug": "flowspace"
+    },
+    {
+      "name": "Sourceress",
+      "domain": "sourceress.com",
+      "slug": "sourceress"
+    },
+    {
+      "name": "OneLocal",
+      "domain": "onelocal.com",
+      "slug": "onelocal"
+    },
+    {
+      "name": "Muzz",
+      "domain": "muzz.com",
+      "slug": "muzz"
+    },
+    {
+      "name": "May Mobility",
+      "domain": "maymobility.com",
+      "slug": "may mobility"
+    },
+    {
+      "name": "Zendar",
+      "domain": "zendar.io",
+      "slug": "zendar"
+    },
+    {
+      "name": "AssemblyAI",
+      "domain": "assemblyai.com",
+      "slug": "assemblyai"
+    },
+    {
+      "name": "Just Appraised",
+      "domain": "justappraised.com",
+      "slug": "just appraised"
+    },
+    {
+      "name": "Proven Group",
+      "domain": "provenskincare.com",
+      "slug": "proven group"
+    },
+    {
+      "name": "Quantstamp",
+      "domain": "quantstamp.com",
+      "slug": "quantstamp"
+    },
+    {
+      "name": "Spellbrush",
+      "domain": "spellbrush.com",
+      "slug": "spellbrush"
+    },
+    {
+      "name": "Blueberry Pediatrics",
+      "domain": "blueberrypediatrics.com",
+      "slug": "blueberry pediatrics"
+    },
+    {
+      "name": "Shogun",
+      "domain": "getshogun.com",
+      "slug": "shogun"
+    },
+    {
+      "name": "Jasper.ai",
+      "domain": "jasper.ai",
+      "slug": "jasper.ai"
+    },
+    {
+      "name": "Assembly",
+      "domain": "assembly.com",
+      "slug": "assembly"
+    },
+    {
+      "name": "Fondo",
+      "domain": "fondo.com",
+      "slug": "fondo"
+    },
+    {
+      "name": "Sixfold Bioscience",
+      "domain": "sixfold.bio",
+      "slug": "sixfold bioscience"
+    },
+    {
+      "name": "CoinTracker",
+      "domain": "cointracker.com",
+      "slug": "cointracker"
+    },
+    {
+      "name": "NEXGENT",
+      "domain": "ngt.academy",
+      "slug": "nexgent"
+    },
+    {
+      "name": "Promise",
+      "domain": "promise-pay.com",
+      "slug": "promise"
+    },
+    {
+      "name": "Modern Health",
+      "domain": "modernhealth.com",
+      "slug": "modern health"
+    },
+    {
+      "name": "Nuvocargo",
+      "domain": "nuvocargo.com",
+      "slug": "nuvocargo"
+    },
+    {
+      "name": "Vanta",
+      "domain": "vanta.com",
+      "slug": "vanta"
+    },
+    {
+      "name": "LUS Brands",
+      "domain": "lusbrands.com",
+      "slug": "lus brands"
+    },
+    {
+      "name": "BioRender",
+      "domain": "biorender.com",
+      "slug": "biorender"
+    },
+    {
+      "name": "Sourcify",
+      "domain": "sourcify.com",
+      "slug": "sourcify"
+    },
+    {
+      "name": "Evolve (makers of Podcast App & Rest)",
+      "domain": "getrest.app",
+      "slug": "evolve (makers of podcast app & rest)"
+    },
+    {
+      "name": "Let's Do This",
+      "domain": "letsdothis.com",
+      "slug": "let's do this"
+    },
+    {
+      "name": "Acely",
+      "domain": "acely.com",
+      "slug": "acely"
+    },
+    {
+      "name": "Treasury Prime",
+      "domain": "treasuryprime.com",
+      "slug": "treasury prime"
+    },
+    {
+      "name": "Gainful",
+      "domain": "gainful.com",
+      "slug": "gainful"
+    },
+    {
+      "name": "Weekend (fmr. Volley)",
+      "domain": "weekend.com",
+      "slug": "weekend (fmr. volley)"
+    },
+    {
+      "name": "Substack",
+      "domain": "substack.com",
+      "slug": "substack"
+    },
+    {
+      "name": "Pelago",
+      "domain": "pelagohealth.com",
+      "slug": "pelago"
+    },
+    {
+      "name": "Tilt (f.k.a. Delphia)",
+      "domain": "tilt.io",
+      "slug": "tilt (f.k.a. delphia)"
+    },
+    {
+      "name": "SafetyWing",
+      "domain": "safetywing.com",
+      "slug": "safetywing"
+    },
+    {
+      "name": "OpenSea",
+      "domain": "opensea.io",
+      "slug": "opensea"
+    },
+    {
+      "name": "ArchForm",
+      "domain": "archform.com",
+      "slug": "archform"
+    },
+    {
+      "name": "ZBiotics",
+      "domain": "zbiotics.com",
+      "slug": "zbiotics"
+    },
+    {
+      "name": "Culture Biosciences",
+      "domain": "culturebiosciences.com",
+      "slug": "culture biosciences"
+    },
+    {
+      "name": "Observe.AI",
+      "domain": "observe.ai",
+      "slug": "observe.ai"
+    },
+    {
+      "name": "Tarjimly (acquired)",
+      "domain": "tarjimly.org",
+      "slug": "tarjimly (acquired)"
+    },
+    {
+      "name": "Anjuna",
+      "domain": "anjuna.io",
+      "slug": "anjuna"
+    },
+    {
+      "name": "CaptivateIQ",
+      "domain": "captivateiq.com",
+      "slug": "captivateiq"
+    },
+    {
+      "name": "Swayable",
+      "domain": "swayable.com",
+      "slug": "swayable"
+    },
+    {
+      "name": "Replit",
+      "domain": "replit.com",
+      "slug": "replit"
+    },
+    {
+      "name": "Snackpass",
+      "domain": "snackpass.co",
+      "slug": "snackpass"
+    },
+    {
+      "name": "Curebase",
+      "domain": "curebase.ai",
+      "slug": "curebase"
+    },
+    {
+      "name": "Honeylove",
+      "domain": "honeylove.com",
+      "slug": "honeylove"
+    },
+    {
+      "name": "OWNY",
+      "domain": "owny.com",
+      "slug": "owny"
+    },
+    {
+      "name": "Within",
+      "domain": "within.ai",
+      "slug": "within"
+    },
+    {
+      "name": "C16 Biosciences",
+      "domain": "c16bio.com",
+      "slug": "c16 biosciences"
+    },
+    {
+      "name": "Modern Treasury",
+      "domain": "moderntreasury.com",
+      "slug": "modern treasury"
+    },
+    {
+      "name": "Verse Medical",
+      "domain": "versemedical.com",
+      "slug": "verse medical"
+    },
+    {
+      "name": "RevenueCat",
+      "domain": "revenuecat.com",
+      "slug": "revenuecat"
+    },
+    {
+      "name": "Activeloop",
+      "domain": "activeloop.ai",
+      "slug": "activeloop"
+    },
+    {
+      "name": "Titan",
+      "domain": "titan.com",
+      "slug": "titan"
+    },
+    {
+      "name": "Inscribe",
+      "domain": "inscribe.ai",
+      "slug": "inscribe"
+    },
+    {
+      "name": "JITX",
+      "domain": "jitx.com",
+      "slug": "jitx"
+    },
+    {
+      "name": "Quo (fka OpenPhone)",
+      "domain": "quo.com",
+      "slug": "quo (fka openphone)"
+    },
+    {
+      "name": "The Good Food Institute",
+      "domain": "gfi.org",
+      "slug": "the good food institute"
+    },
+    {
+      "name": "Meru Health",
+      "domain": "meruhealth.com",
+      "slug": "meru health"
+    },
+    {
+      "name": "Embeddables",
+      "domain": "embeddables.com",
+      "slug": "embeddables"
+    },
+    {
+      "name": "64x Bio",
+      "domain": "64xbio.com",
+      "slug": "64x bio"
+    },
+    {
+      "name": "Pocket Worlds",
+      "domain": "pocketworlds.com",
+      "slug": "pocket worlds"
+    },
+    {
+      "name": "Easol",
+      "domain": "easol.com",
+      "slug": "easol"
+    },
+    {
+      "name": "Corvus Robotics",
+      "domain": "corvus-robotics.com",
+      "slug": "corvus robotics"
+    },
+    {
+      "name": "Duffel",
+      "domain": "duffel.com",
+      "slug": "duffel"
+    },
+    {
+      "name": "UBITS",
+      "domain": "ubits.com",
+      "slug": "ubits"
+    },
+    {
+      "name": "DreamCraft Entertainment, Inc.",
+      "domain": "dreamcraft.com",
+      "slug": "dreamcraft entertainment, inc."
+    },
+    {
+      "name": "CB Therapeutics",
+      "domain": "cbthera.com",
+      "slug": "cb therapeutics"
+    },
+    {
+      "name": "Pine Park Health",
+      "domain": "pineparkhealth.com",
+      "slug": "pine park health"
+    },
+    {
+      "name": "Mytos",
+      "domain": "mytos.bio",
+      "slug": "mytos"
+    },
+    {
+      "name": "BlueCargo",
+      "domain": "bluecargo.io",
+      "slug": "bluecargo"
+    },
+    {
+      "name": "Alpha Vantage",
+      "domain": "alphavantage.co",
+      "slug": "alpha vantage"
+    },
+    {
+      "name": "Papa",
+      "domain": "papa.com",
+      "slug": "papa"
+    },
+    {
+      "name": "Canary Technologies",
+      "domain": "canarytechnologies.com",
+      "slug": "canary technologies"
+    },
+    {
+      "name": "Prodigal",
+      "domain": "prodigaltech.com",
+      "slug": "prodigal"
+    },
+    {
+      "name": "Names & Faces",
+      "domain": "namesandfaces.com",
+      "slug": "names & faces"
+    },
+    {
+      "name": "Nestor",
+      "domain": "nestorup.com",
+      "slug": "nestor"
+    },
+    {
+      "name": "Eden",
+      "domain": "edenmed.com",
+      "slug": "eden"
+    },
+    {
+      "name": "Helicarrier (prev Buycoins)",
+      "domain": "helicarrier.studio",
+      "slug": "helicarrier (prev buycoins)"
+    },
+    {
+      "name": "Mutiny",
+      "domain": "mutinyhq.com",
+      "slug": "mutiny"
+    },
+    {
+      "name": "Leena AI",
+      "domain": "leena.ai",
+      "slug": "leena ai"
+    },
+    {
+      "name": "Oxygen",
+      "domain": "getoxygen.com",
+      "slug": "oxygen"
+    },
+    {
+      "name": "SPATE",
+      "domain": "spate.nyc",
+      "slug": "spate"
+    },
+    {
+      "name": "Enveritas",
+      "domain": "enveritas.org",
+      "slug": "enveritas"
+    },
+    {
+      "name": "LemonBox",
+      "domain": "lemonbox.com",
+      "slug": "lemonbox"
+    },
+    {
+      "name": "Culdesac",
+      "domain": "culdesac.com",
+      "slug": "culdesac"
+    },
+    {
+      "name": "Overview",
+      "domain": "overview.ai",
+      "slug": "overview"
+    },
+    {
+      "name": "Trexo Robotics",
+      "domain": "trexorobotics.com",
+      "slug": "trexo robotics"
+    },
+    {
+      "name": "Positive",
+      "domain": "positive.co",
+      "slug": "positive"
+    },
+    {
+      "name": "Keeper",
+      "domain": "keepertax.com",
+      "slug": "keeper"
+    },
+    {
+      "name": "Kalshi",
+      "domain": "kalshi.com",
+      "slug": "kalshi"
+    },
+    {
+      "name": "Centaur",
+      "domain": "centaur.ai",
+      "slug": "centaur"
+    },
+    {
+      "name": "FLOWER CO.",
+      "domain": "flowercompany.com",
+      "slug": "flower co."
+    },
+    {
+      "name": "BrainKey",
+      "domain": "brainkey.ai",
+      "slug": "brainkey"
+    },
+    {
+      "name": "MedCrypt",
+      "domain": "medcrypt.co",
+      "slug": "medcrypt"
+    },
+    {
+      "name": "Windwalk",
+      "domain": "windwalk.com",
+      "slug": "windwalk"
+    },
+    {
+      "name": "Middesk",
+      "domain": "middesk.com",
+      "slug": "middesk"
+    },
+    {
+      "name": "GoLinks",
+      "domain": "golinks.io",
+      "slug": "golinks"
+    },
+    {
+      "name": "PatternFast (prior: Tailornova/Couturme)",
+      "domain": "patternfast.com",
+      "slug": "patternfast (prior: tailornova/couturme)"
+    },
+    {
+      "name": "Community Phone Company",
+      "domain": "communityphone.org",
+      "slug": "community phone company"
+    },
+    {
+      "name": "Nabis",
+      "domain": "nabis.com",
+      "slug": "nabis"
+    },
+    {
+      "name": "AI Insurance",
+      "domain": "aiinsurance.io",
+      "slug": "ai insurance"
+    },
+    {
+      "name": "Switchboard",
+      "domain": "onswitchboard.com",
+      "slug": "switchboard"
+    },
+    {
+      "name": "Ashby",
+      "domain": "ashbyhq.com",
+      "slug": "ashby"
+    },
+    {
+      "name": "Probably Genetic",
+      "domain": "probablygenetic.com",
+      "slug": "probably genetic"
+    },
+    {
+      "name": "Superorder",
+      "domain": "superorder.com",
+      "slug": "superorder"
+    },
+    {
+      "name": "Bunkerhill Health",
+      "domain": "bunkerhillhealth.com",
+      "slug": "bunkerhill health"
+    },
+    {
+      "name": "Handle",
+      "domain": "handle.com",
+      "slug": "handle"
+    },
+    {
+      "name": "Mobot",
+      "domain": "mobot.io",
+      "slug": "mobot"
+    },
+    {
+      "name": "Landed",
+      "domain": "gotlanded.com",
+      "slug": "landed"
+    },
+    {
+      "name": "Axel Travel",
+      "domain": "helloaxel.com",
+      "slug": "axel travel"
+    },
+    {
+      "name": "Volta Labs, Inc.",
+      "domain": "voltalabs.com",
+      "slug": "volta labs, inc."
+    },
+    {
+      "name": "Heart Aerospace",
+      "domain": "heartaerospace.com",
+      "slug": "heart aerospace"
+    },
+    {
+      "name": "Dagger",
+      "domain": "dagger.io",
+      "slug": "dagger"
+    },
+    {
+      "name": "Our World in Data",
+      "domain": "ourworldindata.org",
+      "slug": "our world in data"
+    },
+    {
+      "name": "Alpaca",
+      "domain": "alpaca.markets",
+      "slug": "alpaca"
+    },
+    {
+      "name": "AmpUp",
+      "domain": "ampup.io",
+      "slug": "ampup"
+    },
+    {
+      "name": "NALA",
+      "domain": "nala.com",
+      "slug": "nala"
+    },
+    {
+      "name": "Beacons",
+      "domain": "beacons.ai",
+      "slug": "beacons"
+    },
+    {
+      "name": "Keynua",
+      "domain": "keynua.com",
+      "slug": "keynua"
+    },
+    {
+      "name": "Emi Labs",
+      "domain": "emilabs.ai",
+      "slug": "emi labs"
+    },
+    {
+      "name": "Glide",
+      "domain": "glideapps.com",
+      "slug": "glide"
+    },
+    {
+      "name": "VotingWorks",
+      "domain": "voting.works",
+      "slug": "votingworks"
+    },
+    {
+      "name": "Globe",
+      "domain": "globe.exchange",
+      "slug": "globe"
+    },
+    {
+      "name": "Verto",
+      "domain": "vertofx.com",
+      "slug": "verto"
+    },
+    {
+      "name": "OutRival, Inc.",
+      "domain": "outrival.com",
+      "slug": "outrival, inc."
+    },
+    {
+      "name": "1910",
+      "domain": "1910.ai",
+      "slug": "1910"
+    },
+    {
+      "name": "Prometheus",
+      "domain": "prometheusfuels.com",
+      "slug": "prometheus"
+    },
+    {
+      "name": "Numero",
+      "domain": "numero.ai",
+      "slug": "numero"
+    },
+    {
+      "name": "rct AI",
+      "domain": "rct.ai",
+      "slug": "rct ai"
+    },
+    {
+      "name": "Atlas",
+      "domain": "atlascard.com",
+      "slug": "atlas"
+    },
+    {
+      "name": "NaturAll Club",
+      "domain": "naturallclub.com",
+      "slug": "naturall club"
+    },
+    {
+      "name": "Buy Me a Coffee",
+      "domain": "buymeacoffee.com",
+      "slug": "buy me a coffee"
+    },
+    {
+      "name": "Shef",
+      "domain": "shef.com",
+      "slug": "shef"
+    },
+    {
+      "name": "Prenda",
+      "domain": "prenda.com",
+      "slug": "prenda"
+    },
+    {
+      "name": "Vouch",
+      "domain": "vouch.us",
+      "slug": "vouch"
+    },
+    {
+      "name": "Apero Health",
+      "domain": "aperohealth.com",
+      "slug": "apero health"
+    },
+    {
+      "name": "Method Financial",
+      "domain": "methodfi.com",
+      "slug": "method financial"
+    },
+    {
+      "name": "Legacy",
+      "domain": "givelegacy.com",
+      "slug": "legacy"
+    },
+    {
+      "name": "Juno College of Technology",
+      "domain": "junocollege.com",
+      "slug": "juno college of technology"
+    },
+    {
+      "name": "Odeko",
+      "domain": "odeko.com",
+      "slug": "odeko"
+    },
+    {
+      "name": "Short Story",
+      "domain": "shortstorybox.com",
+      "slug": "short story"
+    },
+    {
+      "name": "Zeal",
+      "domain": "zeal.com",
+      "slug": "zeal"
+    },
+    {
+      "name": "Hype and Vice",
+      "domain": "hypeandvice.com",
+      "slug": "hype and vice"
+    },
+    {
+      "name": "Genecis Bio",
+      "domain": "genecis.co",
+      "slug": "genecis bio"
+    },
+    {
+      "name": "Pair Team",
+      "domain": "pairteam.com",
+      "slug": "pair team"
+    },
+    {
+      "name": "Lucid Bots",
+      "domain": "lucidbots.com",
+      "slug": "lucid bots"
+    },
+    {
+      "name": "TRM Labs",
+      "domain": "trmlabs.com",
+      "slug": "trm labs"
+    },
+    {
+      "name": "Prolific",
+      "domain": "prolific.com",
+      "slug": "prolific"
+    },
+    {
+      "name": "UpEquity",
+      "domain": "upequity.com",
+      "slug": "upequity"
+    },
+    {
+      "name": "Green Canopy NODE",
+      "domain": "greencanopynode.com",
+      "slug": "green canopy node"
+    },
+    {
+      "name": "Canix",
+      "domain": "canix.com",
+      "slug": "canix"
+    },
+    {
+      "name": "Rainbow",
+      "domain": "rainbow.me",
+      "slug": "rainbow"
+    },
+    {
+      "name": "Flo",
+      "domain": "joinflo.com",
+      "slug": "flo"
+    },
+    {
+      "name": "DirectShifts",
+      "domain": "directshifts.com",
+      "slug": "directshifts"
+    },
+    {
+      "name": "Arpeggio Bio",
+      "domain": "arpeggiobio.com",
+      "slug": "arpeggio bio"
+    },
+    {
+      "name": "CoLab",
+      "domain": "colabsoftware.com",
+      "slug": "colab"
+    },
+    {
+      "name": "LineLeap",
+      "domain": "lineleap.com",
+      "slug": "lineleap"
+    },
+    {
+      "name": "Ramen VR",
+      "domain": "ramenvr.com",
+      "slug": "ramen vr"
+    },
+    {
+      "name": "Hightouch",
+      "domain": "hightouch.com",
+      "slug": "hightouch"
+    },
+    {
+      "name": "Trella",
+      "domain": "trella.app",
+      "slug": "trella"
+    },
+    {
+      "name": "Recidiviz",
+      "domain": "recidiviz.org",
+      "slug": "recidiviz"
+    },
+    {
+      "name": "InEvent",
+      "domain": "inevent.com",
+      "slug": "inevent"
+    },
+    {
+      "name": "Freshpaint",
+      "domain": "freshpaint.io",
+      "slug": "freshpaint"
+    },
+    {
+      "name": "Mudafy",
+      "domain": "mudafy.com",
+      "slug": "mudafy"
+    },
+    {
+      "name": "zeroheight",
+      "domain": "zeroheight.com",
+      "slug": "zeroheight"
+    },
+    {
+      "name": "Curri",
+      "domain": "curri.com",
+      "slug": "curri"
+    },
+    {
+      "name": "treble.ai",
+      "domain": "treble.ai",
+      "slug": "treble.ai"
+    },
+    {
+      "name": "Coco Wallet",
+      "domain": "cocowallet.app",
+      "slug": "coco wallet"
+    },
+    {
+      "name": "Wonderly",
+      "domain": "wonderly.com",
+      "slug": "wonderly"
+    },
+    {
+      "name": "GitStart",
+      "domain": "gitstart.com",
+      "slug": "gitstart"
+    },
+    {
+      "name": "Sequence Bio",
+      "domain": "sequencebio.com",
+      "slug": "sequence bio"
+    },
+    {
+      "name": "Karat Financial",
+      "domain": "trykarat.com",
+      "slug": "karat financial"
+    },
+    {
+      "name": "Accord",
+      "domain": "inaccord.com",
+      "slug": "accord"
+    },
+    {
+      "name": "Paragon",
+      "domain": "useparagon.com",
+      "slug": "paragon"
+    },
+    {
+      "name": "Porter",
+      "domain": "porter.run",
+      "slug": "porter"
+    },
+    {
+      "name": "Pulley",
+      "domain": "pulley.com",
+      "slug": "pulley"
+    },
+    {
+      "name": "MindsDB",
+      "domain": "mindsdb.com",
+      "slug": "mindsdb"
+    },
+    {
+      "name": "Ophelia",
+      "domain": "ophelia.com",
+      "slug": "ophelia"
+    },
+    {
+      "name": "Segmed",
+      "domain": "segmed.ai",
+      "slug": "segmed"
+    },
+    {
+      "name": "Explo",
+      "domain": "explo.co",
+      "slug": "explo"
+    },
+    {
+      "name": "Taiv",
+      "domain": "taiv.tv",
+      "slug": "taiv"
+    },
+    {
+      "name": "Tough Commerce",
+      "domain": "toughcommerce.com",
+      "slug": "tough commerce"
+    },
+    {
+      "name": "Perceptive Technologies",
+      "domain": "perceptive.io",
+      "slug": "perceptive technologies"
+    },
+    {
+      "name": "Handoff",
+      "domain": "handoff.ai",
+      "slug": "handoff"
+    },
+    {
+      "name": "H1",
+      "domain": "h1.co",
+      "slug": "h1"
+    },
+    {
+      "name": "Datasaur",
+      "domain": "datasaur.ai",
+      "slug": "datasaur"
+    },
+    {
+      "name": "Haven",
+      "domain": "havenservicing.com",
+      "slug": "haven"
+    },
+    {
+      "name": "SINAI",
+      "domain": "sinai.com",
+      "slug": "sinai"
+    },
+    {
+      "name": "Eze",
+      "domain": "ezeit.ai",
+      "slug": "eze"
+    },
+    {
+      "name": "Benepass",
+      "domain": "benepass.com",
+      "slug": "benepass"
+    },
+    {
+      "name": "Grain",
+      "domain": "trygrain.com",
+      "slug": "grain"
+    },
+    {
+      "name": "Fly.io",
+      "domain": "fly.io",
+      "slug": "fly.io"
+    },
+    {
+      "name": "Tienda Crypto",
+      "domain": "tiendacrypto.com",
+      "slug": "tienda crypto"
+    },
+    {
+      "name": "Whatnot",
+      "domain": "whatnot.com",
+      "slug": "whatnot"
+    },
+    {
+      "name": "Medicare Vox (fka Fair Square)",
+      "domain": "medicarevox.com",
+      "slug": "medicare vox (fka fair square)"
+    },
+    {
+      "name": "General Proximity",
+      "domain": "generalproximity.bio",
+      "slug": "general proximity"
+    },
+    {
+      "name": "Ello",
+      "domain": "ello.com",
+      "slug": "ello"
+    },
+    {
+      "name": "Cortex",
+      "domain": "cortex.io",
+      "slug": "cortex"
+    },
+    {
+      "name": "Release",
+      "domain": "release.com",
+      "slug": "release"
+    },
+    {
+      "name": "BuildBuddy",
+      "domain": "buildbuddy.io",
+      "slug": "buildbuddy"
+    },
+    {
+      "name": "Vori",
+      "domain": "vori.com",
+      "slug": "vori"
+    },
+    {
+      "name": "Kinter",
+      "domain": "kinter.ai",
+      "slug": "kinter"
+    },
+    {
+      "name": "Candid Health",
+      "domain": "candidhealth.com",
+      "slug": "candid health"
+    },
+    {
+      "name": "PostHog",
+      "domain": "posthog.com",
+      "slug": "posthog"
+    },
+    {
+      "name": "AIOS",
+      "domain": "aiosmedical.notion.site",
+      "slug": "aios"
+    },
+    {
+      "name": "Junction",
+      "domain": "junction.com",
+      "slug": "junction"
+    },
+    {
+      "name": "Recurrency",
+      "domain": "recurrency.com",
+      "slug": "recurrency"
+    },
+    {
+      "name": "PostEra",
+      "domain": "postera.ai",
+      "slug": "postera"
+    },
+    {
+      "name": "Zeo Route Planner",
+      "domain": "zeorouteplanner.com",
+      "slug": "zeo route planner"
+    },
+    {
+      "name": "HireSweet",
+      "domain": "hiresweet.com",
+      "slug": "hiresweet"
+    },
+    {
+      "name": "Raycast",
+      "domain": "raycast.com",
+      "slug": "raycast"
+    },
+    {
+      "name": "Angle Health",
+      "domain": "anglehealth.com",
+      "slug": "angle health"
+    },
+    {
+      "name": "OpenBiome",
+      "domain": "openbiome.org",
+      "slug": "openbiome"
+    },
+    {
+      "name": "SOMATIC",
+      "domain": "getsomatic.com",
+      "slug": "somatic"
+    },
+    {
+      "name": "Thndr",
+      "domain": "thndr.app",
+      "slug": "thndr"
+    },
+    {
+      "name": "Swipe Technologies",
+      "domain": "getswipe.com",
+      "slug": "swipe technologies"
+    },
+    {
+      "name": "ElectroNeek",
+      "domain": "electroneek.com",
+      "slug": "electroneek"
+    },
+    {
+      "name": "BeGo",
+      "domain": "bego.ai",
+      "slug": "bego"
+    },
+    {
+      "name": "STARK BANK",
+      "domain": "starkbank.com",
+      "slug": "stark bank"
+    },
+    {
+      "name": "Handl",
+      "domain": "handl.ai",
+      "slug": "handl"
+    },
+    {
+      "name": "Nomic Bio",
+      "domain": "nomic.bio",
+      "slug": "nomic bio"
+    },
+    {
+      "name": "Stable",
+      "domain": "usestable.com",
+      "slug": "stable"
+    },
+    {
+      "name": "Recall.ai",
+      "domain": "recall.ai",
+      "slug": "recall.ai"
+    },
+    {
+      "name": "Living Carbon",
+      "domain": "livingcarbon.com",
+      "slug": "living carbon"
+    },
+    {
+      "name": "Airbyte",
+      "domain": "airbyte.com",
+      "slug": "airbyte"
+    },
+    {
+      "name": "Humanly",
+      "domain": "humanly.io",
+      "slug": "humanly"
+    },
+    {
+      "name": "Gas Pos",
+      "domain": "gaspos.co",
+      "slug": "gas pos"
+    },
+    {
+      "name": "Ansa Biotechnologies",
+      "domain": "ansabio.com",
+      "slug": "ansa biotechnologies"
+    },
+    {
+      "name": "Ochre Bio",
+      "domain": "ochre-bio.com",
+      "slug": "ochre bio"
+    },
+    {
+      "name": "Algen Biotechnologies",
+      "domain": "algenbio.com",
+      "slug": "algen biotechnologies"
+    },
+    {
+      "name": "Zip",
+      "domain": "ziphq.com",
+      "slug": "zip"
+    },
+    {
+      "name": "Increase",
+      "domain": "increase.com",
+      "slug": "increase"
+    },
+    {
+      "name": "Luminai",
+      "domain": "luminai.com",
+      "slug": "luminai"
+    },
+    {
+      "name": "Jeeves",
+      "domain": "tryjeeves.com",
+      "slug": "jeeves"
+    },
+    {
+      "name": "Roboflow",
+      "domain": "roboflow.com",
+      "slug": "roboflow"
+    },
+    {
+      "name": "inFeedo AI",
+      "domain": "infeedo.ai",
+      "slug": "infeedo ai"
+    },
+    {
+      "name": "Datafold",
+      "domain": "datafold.com",
+      "slug": "datafold"
+    },
+    {
+      "name": "Lightdash",
+      "domain": "lightdash.com",
+      "slug": "lightdash"
+    },
+    {
+      "name": "Blue Onion",
+      "domain": "blueonion.ai",
+      "slug": "blue onion"
+    },
+    {
+      "name": "Dripos",
+      "domain": "dripos.com",
+      "slug": "dripos"
+    },
+    {
+      "name": "AtoB",
+      "domain": "atob.com",
+      "slug": "atob"
+    },
+    {
+      "name": "RingMD",
+      "domain": "ring.md",
+      "slug": "ringmd"
+    },
+    {
+      "name": "Seam",
+      "domain": "seam.co",
+      "slug": "seam"
+    },
+    {
+      "name": "VenoStent",
+      "domain": "venostent.com",
+      "slug": "venostent"
+    },
+    {
+      "name": "Novel",
+      "domain": "trynovel.com",
+      "slug": "novel"
+    },
+    {
+      "name": "Pave",
+      "domain": "pave.com",
+      "slug": "pave"
+    },
+    {
+      "name": "Hypotenuse AI",
+      "domain": "hypotenuse.ai",
+      "slug": "hypotenuse ai"
+    },
+    {
+      "name": "Synapticure",
+      "domain": "synapticure.com",
+      "slug": "synapticure"
+    },
+    {
+      "name": "Kernal Biologics",
+      "domain": "kernalbio.com",
+      "slug": "kernal biologics"
+    },
+    {
+      "name": "Swif.ai UEM",
+      "domain": "swif.ai",
+      "slug": "swif.ai uem"
+    },
+    {
+      "name": "Arist",
+      "domain": "arist.co",
+      "slug": "arist"
+    },
+    {
+      "name": "Blissway",
+      "domain": "blissway.com",
+      "slug": "blissway"
+    },
+    {
+      "name": "doola",
+      "domain": "doola.com",
+      "slug": "doola"
+    },
+    {
+      "name": "Seal",
+      "domain": "seal.run",
+      "slug": "seal"
+    },
+    {
+      "name": "Bits",
+      "domain": "getbits.app",
+      "slug": "bits"
+    },
+    {
+      "name": "Atomic",
+      "domain": "atomicvest.com",
+      "slug": "atomic"
+    },
+    {
+      "name": "Osmind",
+      "domain": "osmind.org",
+      "slug": "osmind"
+    },
+    {
+      "name": "Daybreak Health",
+      "domain": "daybreakhealth.com",
+      "slug": "daybreak health"
+    },
+    {
+      "name": "Mesh",
+      "domain": "mesh.ai",
+      "slug": "mesh"
+    },
+    {
+      "name": "Nextera Robotics | DIDGE.ai",
+      "domain": "nexterarobotics.com",
+      "slug": "nextera robotics | didge.ai"
+    },
+    {
+      "name": "Vitable Health",
+      "domain": "vitablehealth.com",
+      "slug": "vitable health"
+    },
+    {
+      "name": "Balance",
+      "domain": "getbalance.com",
+      "slug": "balance"
+    },
+    {
+      "name": "BIK",
+      "domain": "bik.ai",
+      "slug": "bik"
+    },
+    {
+      "name": "Notabene",
+      "domain": "notabene.id",
+      "slug": "notabene"
+    },
+    {
+      "name": "Kingdom",
+      "domain": "kingdomsuperculture.com",
+      "slug": "kingdom"
+    },
+    {
+      "name": "Flint",
+      "domain": "withflint.com",
+      "slug": "flint"
+    },
+    {
+      "name": "TyltGO",
+      "domain": "tyltgo.com",
+      "slug": "tyltgo"
+    },
+    {
+      "name": "Formal",
+      "domain": "formal.ai",
+      "slug": "formal"
+    },
+    {
+      "name": "Laylo",
+      "domain": "laylo.com",
+      "slug": "laylo"
+    },
+    {
+      "name": "HENRY",
+      "domain": "soyhenry.com",
+      "slug": "henry"
+    },
+    {
+      "name": "Arketa",
+      "domain": "arketa.com",
+      "slug": "arketa"
+    },
+    {
+      "name": "CarbonChain",
+      "domain": "carbonchain.com",
+      "slug": "carbonchain"
+    },
+    {
+      "name": "SockSoho",
+      "domain": "socksoho.com",
+      "slug": "socksoho"
+    },
+    {
+      "name": "Ready",
+      "domain": "ready.net",
+      "slug": "ready"
+    },
+    {
+      "name": "Taktile",
+      "domain": "taktile.com",
+      "slug": "taktile"
+    },
+    {
+      "name": "Draftwise",
+      "domain": "draftwise.com",
+      "slug": "draftwise"
+    },
+    {
+      "name": "Afriex",
+      "domain": "afriexapp.com",
+      "slug": "afriex"
+    },
+    {
+      "name": "Lendtable",
+      "domain": "lendtable.com",
+      "slug": "lendtable"
+    },
+    {
+      "name": "Glimpse",
+      "domain": "tryglimpse.com",
+      "slug": "glimpse"
+    },
+    {
+      "name": "Mozart Data",
+      "domain": "mozartdata.com",
+      "slug": "mozart data"
+    },
+    {
+      "name": "Inspectify",
+      "domain": "inspectify.com",
+      "slug": "inspectify"
+    },
+    {
+      "name": "Zuddl",
+      "domain": "zuddl.com",
+      "slug": "zuddl"
+    },
+    {
+      "name": "Finch",
+      "domain": "tryfinch.com",
+      "slug": "finch"
+    },
+    {
+      "name": "Fieldguide",
+      "domain": "fieldguide.com",
+      "slug": "fieldguide"
+    },
+    {
+      "name": "Heron",
+      "domain": "herondata.io",
+      "slug": "heron"
+    },
+    {
+      "name": "Future Fields",
+      "domain": "futurefields.io",
+      "slug": "future fields"
+    },
+    {
+      "name": "SiPhox Health",
+      "domain": "siphoxhealth.com",
+      "slug": "siphox health"
+    },
+    {
+      "name": "Gilgamesh Pharmaceuticals",
+      "domain": "gilgameshpharmaceutical.com",
+      "slug": "gilgamesh pharmaceuticals"
+    },
+    {
+      "name": "Abacum",
+      "domain": "abacum.ai",
+      "slug": "abacum"
+    },
+    {
+      "name": "cloud humans",
+      "domain": "cloudhumans.com",
+      "slug": "cloud humans"
+    },
+    {
+      "name": "gaiia",
+      "domain": "gaiia.com",
+      "slug": "gaiia"
+    },
+    {
+      "name": "Atomic Industries",
+      "domain": "atomic.industries",
+      "slug": "atomic industries"
+    },
+    {
+      "name": "authzed",
+      "domain": "authzed.com",
+      "slug": "authzed"
+    },
+    {
+      "name": "Humaans",
+      "domain": "humaans.io",
+      "slug": "humaans"
+    },
+    {
+      "name": "Albedo",
+      "domain": "albedo.com",
+      "slug": "albedo"
+    },
+    {
+      "name": "DreamWorld",
+      "domain": "playdreamworld.com",
+      "slug": "dreamworld"
+    },
+    {
+      "name": "Howdy.com",
+      "domain": "howdy.com",
+      "slug": "howdy.com"
+    },
+    {
+      "name": "MedMe Health",
+      "domain": "medmehealth.com",
+      "slug": "medme health"
+    },
+    {
+      "name": "Spokn",
+      "domain": "getspokn.com",
+      "slug": "spokn"
+    },
+    {
+      "name": "Hapi",
+      "domain": "hapi.trade",
+      "slug": "hapi"
+    },
+    {
+      "name": "SigNoz",
+      "domain": "signoz.io",
+      "slug": "signoz"
+    },
+    {
+      "name": "arnata",
+      "domain": "arnata.com",
+      "slug": "arnata"
+    },
+    {
+      "name": "ModernLoop",
+      "domain": "modernloop.io",
+      "slug": "modernloop"
+    },
+    {
+      "name": "Pibit.ai",
+      "domain": "pibit.ai",
+      "slug": "pibit.ai"
+    },
+    {
+      "name": "Nourish",
+      "domain": "nourish.com",
+      "slug": "nourish"
+    },
+    {
+      "name": "Moichor",
+      "domain": "moichor.com",
+      "slug": "moichor"
+    },
+    {
+      "name": "SpruceID",
+      "domain": "spruceid.com",
+      "slug": "spruceid"
+    },
+    {
+      "name": "Encord",
+      "domain": "encord.com",
+      "slug": "encord"
+    },
+    {
+      "name": "Valink Therapeutics",
+      "domain": "valinktx.com",
+      "slug": "valink therapeutics"
+    },
+    {
+      "name": "Sivo",
+      "domain": "sivo.com",
+      "slug": "sivo"
+    },
+    {
+      "name": "Axle Health",
+      "domain": "axlehealth.com",
+      "slug": "axle health"
+    },
+    {
+      "name": "Cyble",
+      "domain": "cyble.com",
+      "slug": "cyble"
+    },
+    {
+      "name": "Gridware",
+      "domain": "gridware.io",
+      "slug": "gridware"
+    },
+    {
+      "name": "Version Story Compare",
+      "domain": "versionstory.com",
+      "slug": "version story compare"
+    },
+    {
+      "name": "Firstbase.io",
+      "domain": "firstbase.io",
+      "slug": "firstbase.io"
+    },
+    {
+      "name": "Per Diem",
+      "domain": "tryperdiem.com",
+      "slug": "per diem"
+    },
+    {
+      "name": "Aviron Interactive",
+      "domain": "avironactive.com",
+      "slug": "aviron interactive"
+    },
+    {
+      "name": "Camber",
+      "domain": "camber.health",
+      "slug": "camber"
+    },
+    {
+      "name": "Lendflow",
+      "domain": "lendflow.com",
+      "slug": "lendflow"
+    },
+    {
+      "name": "Vapi",
+      "domain": "vapi.ai",
+      "slug": "vapi"
+    },
+    {
+      "name": "Topkey",
+      "domain": "topkey.io",
+      "slug": "topkey"
+    },
+    {
+      "name": "Mindee",
+      "domain": "mindee.com",
+      "slug": "mindee"
+    },
+    {
+      "name": "Anima",
+      "domain": "animahealth.com",
+      "slug": "anima"
+    },
+    {
+      "name": "Popl",
+      "domain": "popl.co",
+      "slug": "popl"
+    },
+    {
+      "name": "Rinsed",
+      "domain": "rinsed.com",
+      "slug": "rinsed"
+    },
+    {
+      "name": "Remora",
+      "domain": "remoracarbon.com",
+      "slug": "remora"
+    },
+    {
+      "name": "LiveFlow",
+      "domain": "liveflow.com",
+      "slug": "liveflow"
+    },
+    {
+      "name": "Hudu",
+      "domain": "hudu.com",
+      "slug": "hudu"
+    },
+    {
+      "name": "Great Question",
+      "domain": "greatquestion.co",
+      "slug": "great question"
+    },
+    {
+      "name": "Datrics",
+      "domain": "datrics.ai",
+      "slug": "datrics"
+    },
+    {
+      "name": "Coderhouse",
+      "domain": "coderhouse.com",
+      "slug": "coderhouse"
+    },
+    {
+      "name": "OpenCode",
+      "domain": "opencode.ai",
+      "slug": "opencode"
+    },
+    {
+      "name": "Darrow",
+      "domain": "darrow.ai",
+      "slug": "darrow"
+    },
+    {
+      "name": "Topline Pro",
+      "domain": "toplinepro.com",
+      "slug": "topline pro"
+    },
+    {
+      "name": "Quicknode",
+      "domain": "quicknode.com",
+      "slug": "quicknode"
+    },
+    {
+      "name": "Resquared",
+      "domain": "re2.ai",
+      "slug": "resquared"
+    },
+    {
+      "name": "Tractian",
+      "domain": "tractian.com",
+      "slug": "tractian"
+    },
+    {
+      "name": "Solo",
+      "domain": "solosuit.com",
+      "slug": "solo"
+    },
+    {
+      "name": "clicOH",
+      "domain": "clicoh.com",
+      "slug": "clicoh"
+    },
+    {
+      "name": "Stoke Space",
+      "domain": "stokespace.com",
+      "slug": "stoke space"
+    },
+    {
+      "name": "InpharmD",
+      "domain": "inpharmd.com",
+      "slug": "inpharmd"
+    },
+    {
+      "name": "Tint",
+      "domain": "tint.ai",
+      "slug": "tint"
+    },
+    {
+      "name": "Slash",
+      "domain": "slash.com",
+      "slug": "slash"
+    },
+    {
+      "name": "Phoenix",
+      "domain": "phoenix.ca",
+      "slug": "phoenix"
+    },
+    {
+      "name": "Feroot Security",
+      "domain": "feroot.com",
+      "slug": "feroot security"
+    },
+    {
+      "name": "Lamar Health",
+      "domain": "lamarhealth.com",
+      "slug": "lamar health"
+    },
+    {
+      "name": "Soraban",
+      "domain": "soraban.com",
+      "slug": "soraban"
+    },
+    {
+      "name": "Stayflexi",
+      "domain": "business.stayflexi.com",
+      "slug": "stayflexi"
+    },
+    {
+      "name": "Ontop",
+      "domain": "getontop.com",
+      "slug": "ontop"
+    },
+    {
+      "name": "FlutterFlow",
+      "domain": "flutterflow.io",
+      "slug": "flutterflow"
+    },
+    {
+      "name": "Foster",
+      "domain": "foster.co",
+      "slug": "foster"
+    },
+    {
+      "name": "OlaClick",
+      "domain": "olaclick.com",
+      "slug": "olaclick"
+    },
+    {
+      "name": "Spline",
+      "domain": "spline.design",
+      "slug": "spline"
+    },
+    {
+      "name": "REGENT",
+      "domain": "regentcraft.com",
+      "slug": "regent"
+    },
+    {
+      "name": "Gigs",
+      "domain": "gigs.com",
+      "slug": "gigs"
+    },
+    {
+      "name": "Prospa",
+      "domain": "getprospa.com",
+      "slug": "prospa"
+    },
+    {
+      "name": "peopleCQ",
+      "domain": "peoplecq.com",
+      "slug": "peoplecq"
+    },
+    {
+      "name": "UPchieve",
+      "domain": "upchieve.org",
+      "slug": "upchieve"
+    },
+    {
+      "name": "Navattic",
+      "domain": "navattic.com",
+      "slug": "navattic"
+    },
+    {
+      "name": "MarqVision",
+      "domain": "marqvision.com",
+      "slug": "marqvision"
+    },
+    {
+      "name": "Moonvalley",
+      "domain": "moonvalley.com",
+      "slug": "moonvalley"
+    },
+    {
+      "name": "Triomics",
+      "domain": "triomics.com",
+      "slug": "triomics"
+    },
+    {
+      "name": "H3X Technologies",
+      "domain": "h3x.tech",
+      "slug": "h3x technologies"
+    },
+    {
+      "name": "SwiftSku",
+      "domain": "swiftsku.com",
+      "slug": "swiftsku"
+    },
+    {
+      "name": "Shepherd",
+      "domain": "shepherdinsurance.com",
+      "slug": "shepherd"
+    },
+    {
+      "name": "Terra API",
+      "domain": "tryterra.co",
+      "slug": "terra api"
+    },
+    {
+      "name": "Palla",
+      "domain": "palla.com",
+      "slug": "palla"
+    },
+    {
+      "name": "Openlayer",
+      "domain": "openlayer.com",
+      "slug": "openlayer"
+    },
+    {
+      "name": "Slope",
+      "domain": "slopepay.com",
+      "slug": "slope"
+    },
+    {
+      "name": "Inversion Space",
+      "domain": "inversionspace.com",
+      "slug": "inversion space"
+    },
+    {
+      "name": "Reframe",
+      "domain": "joinreframeapp.com",
+      "slug": "reframe"
+    },
+    {
+      "name": "AOA Dx",
+      "domain": "aoadx.com",
+      "slug": "aoa dx"
+    },
+    {
+      "name": "Talus Bio",
+      "domain": "talus.bio",
+      "slug": "talus bio"
+    },
+    {
+      "name": "Superwall",
+      "domain": "superwall.com",
+      "slug": "superwall"
+    },
+    {
+      "name": "Yummy",
+      "domain": "yummysuperapp.com",
+      "slug": "yummy"
+    },
+    {
+      "name": "Serif Health",
+      "domain": "serifhealth.com",
+      "slug": "serif health"
+    },
+    {
+      "name": "Customily",
+      "domain": "customily.com",
+      "slug": "customily"
+    },
+    {
+      "name": "Rootly",
+      "domain": "rootly.com",
+      "slug": "rootly"
+    },
+    {
+      "name": "Replo",
+      "domain": "replo.app",
+      "slug": "replo"
+    },
+    {
+      "name": "ARQ",
+      "domain": "arqfinance.com",
+      "slug": "arq"
+    },
+    {
+      "name": "Confido",
+      "domain": "confidotech.com",
+      "slug": "confido"
+    },
+    {
+      "name": "Parallel Bio",
+      "domain": "parallel.bio",
+      "slug": "parallel bio"
+    },
+    {
+      "name": "Advantage Club",
+      "domain": "advantageclub.co",
+      "slug": "advantage club"
+    },
+    {
+      "name": "MobileBoost",
+      "domain": "mobileboost.io",
+      "slug": "mobileboost"
+    },
+    {
+      "name": "Double",
+      "domain": "doublehq.com",
+      "slug": "double"
+    },
+    {
+      "name": "Bite Ninja",
+      "domain": "biteninja.com",
+      "slug": "bite ninja"
+    },
+    {
+      "name": "Anakin",
+      "domain": "anakin.io",
+      "slug": "anakin"
+    },
+    {
+      "name": "InstaKin",
+      "domain": "instakin.com",
+      "slug": "instakin"
+    },
+    {
+      "name": "Union54",
+      "domain": "union54.com",
+      "slug": "union54"
+    },
+    {
+      "name": "Lago",
+      "domain": "getlago.com",
+      "slug": "lago"
+    },
+    {
+      "name": "Forage",
+      "domain": "joinforage.com",
+      "slug": "forage"
+    },
+    {
+      "name": "Tavus",
+      "domain": "tavus.io",
+      "slug": "tavus"
+    },
+    {
+      "name": "Brite",
+      "domain": "britebenefits.com",
+      "slug": "brite"
+    },
+    {
+      "name": "Awesomic",
+      "domain": "awesomic.com",
+      "slug": "awesomic"
+    },
+    {
+      "name": "Kodex",
+      "domain": "kodexglobal.com",
+      "slug": "kodex"
+    },
+    {
+      "name": "Aqua",
+      "domain": "investwithaqua.com",
+      "slug": "aqua"
+    },
+    {
+      "name": "Onebrief",
+      "domain": "onebrief.com",
+      "slug": "onebrief"
+    },
+    {
+      "name": "Govly",
+      "domain": "govly.com",
+      "slug": "govly"
+    },
+    {
+      "name": "testRigor",
+      "domain": "testrigor.com",
+      "slug": "testrigor"
+    },
+    {
+      "name": "Monet",
+      "domain": "monet.com.co",
+      "slug": "monet"
+    },
+    {
+      "name": "Truss",
+      "domain": "trusspayments.com",
+      "slug": "truss"
+    },
+    {
+      "name": "Scispot",
+      "domain": "scispot.com",
+      "slug": "scispot"
+    },
+    {
+      "name": "LemFi",
+      "domain": "lemfi.com",
+      "slug": "lemfi"
+    },
+    {
+      "name": "ShipBlu",
+      "domain": "shipblu.com",
+      "slug": "shipblu"
+    },
+    {
+      "name": "CoLoop",
+      "domain": "coloop.ai",
+      "slug": "coloop"
+    },
+    {
+      "name": "OneSchema",
+      "domain": "oneschema.co",
+      "slug": "oneschema"
+    },
+    {
+      "name": "Aleph Solutions (Alephee)",
+      "domain": "alephee.com",
+      "slug": "aleph solutions (alephee)"
+    },
+    {
+      "name": "KaiPod Learning",
+      "domain": "kaipodlearning.com",
+      "slug": "kaipod learning"
+    },
+    {
+      "name": "Aleph",
+      "domain": "getaleph.com",
+      "slug": "aleph"
+    },
+    {
+      "name": "Digistain",
+      "domain": "digistain.co.uk",
+      "slug": "digistain"
+    },
+    {
+      "name": "Freterium",
+      "domain": "freterium.com",
+      "slug": "freterium"
+    },
+    {
+      "name": "Adaptyv",
+      "domain": "adaptyvbio.com",
+      "slug": "adaptyv"
+    },
+    {
+      "name": "Meticulous",
+      "domain": "meticulous.ai",
+      "slug": "meticulous"
+    },
+    {
+      "name": "Coast",
+      "domain": "trycoast.com",
+      "slug": "coast"
+    },
+    {
+      "name": "Bolster",
+      "domain": "bolsterbuilt.com",
+      "slug": "bolster"
+    },
+    {
+      "name": "Mach9",
+      "domain": "mach9.ai",
+      "slug": "mach9"
+    },
+    {
+      "name": "RMFG",
+      "domain": "rmfg.com",
+      "slug": "rmfg"
+    },
+    {
+      "name": "Chari",
+      "domain": "chari.com",
+      "slug": "chari"
+    },
+    {
+      "name": "Infina",
+      "domain": "infina.vn",
+      "slug": "infina"
+    },
+    {
+      "name": "Genomelink",
+      "domain": "genomelink.io",
+      "slug": "genomelink"
+    },
+    {
+      "name": "Genuity",
+      "domain": "gogenuity.com",
+      "slug": "genuity"
+    },
+    {
+      "name": "Waterplan",
+      "domain": "waterplan.com",
+      "slug": "waterplan"
+    },
+    {
+      "name": "Ferveret",
+      "domain": "ferveret.com",
+      "slug": "ferveret"
+    },
+    {
+      "name": "Pylon",
+      "domain": "pylonump.com",
+      "slug": "pylon"
+    },
+    {
+      "name": "Sensible Biotechnologies",
+      "domain": "sensible.bio",
+      "slug": "sensible biotechnologies"
+    },
+    {
+      "name": "Storylane",
+      "domain": "storylane.io",
+      "slug": "storylane"
+    },
+    {
+      "name": "ContraForce",
+      "domain": "contraforce.com",
+      "slug": "contraforce"
+    },
+    {
+      "name": "Abatable",
+      "domain": "abatable.com",
+      "slug": "abatable"
+    },
+    {
+      "name": "Plai",
+      "domain": "plai.io",
+      "slug": "plai"
+    },
+    {
+      "name": "VedaBio",
+      "domain": "vedabio.com",
+      "slug": "vedabio"
+    },
+    {
+      "name": "Stepful",
+      "domain": "stepful.com",
+      "slug": "stepful"
+    },
+    {
+      "name": "Turion Space",
+      "domain": "turionspace.com",
+      "slug": "turion space"
+    },
+    {
+      "name": "Charge Robotics",
+      "domain": "chargerobotics.com",
+      "slug": "charge robotics"
+    },
+    {
+      "name": "Nash",
+      "domain": "usenash.com",
+      "slug": "nash"
+    },
+    {
+      "name": "Amenli",
+      "domain": "amenli.com",
+      "slug": "amenli"
+    },
+    {
+      "name": "Exa",
+      "domain": "exa.ai",
+      "slug": "exa"
+    },
+    {
+      "name": "Sully",
+      "domain": "sully.ai",
+      "slug": "sully"
+    },
+    {
+      "name": "Careerist",
+      "domain": "careerist.cc",
+      "slug": "careerist"
+    },
+    {
+      "name": "Wyvern",
+      "domain": "wyvern.space",
+      "slug": "wyvern"
+    },
+    {
+      "name": "GrowthBook",
+      "domain": "growthbook.io",
+      "slug": "growthbook"
+    },
+    {
+      "name": "Agave",
+      "domain": "useagave.com",
+      "slug": "agave"
+    },
+    {
+      "name": "Sieve",
+      "domain": "sievedata.com",
+      "slug": "sieve"
+    },
+    {
+      "name": "Selia",
+      "domain": "selia.co",
+      "slug": "selia"
+    },
+    {
+      "name": "PolicyFly",
+      "domain": "policyfly.com",
+      "slug": "policyfly"
+    },
+    {
+      "name": "Hubble Network",
+      "domain": "hubble.com",
+      "slug": "hubble network"
+    },
+    {
+      "name": "Craniometrix",
+      "domain": "craniometrix.com",
+      "slug": "craniometrix"
+    },
+    {
+      "name": "Shinkei Systems",
+      "domain": "shinkei.systems",
+      "slug": "shinkei systems"
+    },
+    {
+      "name": "Stably AI (Orca)",
+      "domain": "orca.dev",
+      "slug": "stably ai (orca)"
+    },
+    {
+      "name": "Fleetzero",
+      "domain": "fleetzero.com",
+      "slug": "fleetzero"
+    },
+    {
+      "name": "Gym Class",
+      "domain": "gymclass.com",
+      "slug": "gym class"
+    },
+    {
+      "name": "Seabound",
+      "domain": "seabound.co",
+      "slug": "seabound"
+    },
+    {
+      "name": "Dynamo AI",
+      "domain": "dynamo.ai",
+      "slug": "dynamo ai"
+    },
+    {
+      "name": "Invert",
+      "domain": "invertbio.com",
+      "slug": "invert"
+    },
+    {
+      "name": "Aspora",
+      "domain": "aspora.com",
+      "slug": "aspora"
+    },
+    {
+      "name": "Vendoo",
+      "domain": "vendoo.co",
+      "slug": "vendoo"
+    },
+    {
+      "name": "Ankr Health",
+      "domain": "ankr.us",
+      "slug": "ankr health"
+    },
+    {
+      "name": "Unlayer",
+      "domain": "unlayer.com",
+      "slug": "unlayer"
+    },
+    {
+      "name": "Complif",
+      "domain": "complif.com",
+      "slug": "complif"
+    },
+    {
+      "name": "Agentnoon",
+      "domain": "agentnoon.com",
+      "slug": "agentnoon"
+    },
+    {
+      "name": "LanceDB",
+      "domain": "lancedb.com",
+      "slug": "lancedb"
+    },
+    {
+      "name": "SnapTrade",
+      "domain": "snaptrade.com",
+      "slug": "snaptrade"
+    },
+    {
+      "name": "Reforged Labs",
+      "domain": "reforgedlabs.com",
+      "slug": "reforged labs"
+    },
+    {
+      "name": "Axis",
+      "domain": "axis.xyz",
+      "slug": "axis"
+    },
+    {
+      "name": "Flagright",
+      "domain": "flagright.com",
+      "slug": "flagright"
+    },
+    {
+      "name": "Gauss",
+      "domain": "gauss.money",
+      "slug": "gauss"
+    },
+    {
+      "name": "IOMETE",
+      "domain": "iomete.com",
+      "slug": "iomete"
+    },
+    {
+      "name": "Mintlify",
+      "domain": "mintlify.com",
+      "slug": "mintlify"
+    },
+    {
+      "name": "PermitFlow",
+      "domain": "permitflow.com",
+      "slug": "permitflow"
+    },
+    {
+      "name": "Velt",
+      "domain": "velt.dev",
+      "slug": "velt"
+    },
+    {
+      "name": "Cogram",
+      "domain": "cogram.com",
+      "slug": "cogram"
+    },
+    {
+      "name": "Enlightra",
+      "domain": "enlightra.com",
+      "slug": "enlightra"
+    },
+    {
+      "name": "Curacel",
+      "domain": "curacel.co",
+      "slug": "curacel"
+    },
+    {
+      "name": "Agency",
+      "domain": "getagency.com",
+      "slug": "agency"
+    },
+    {
+      "name": "Grey",
+      "domain": "grey.co",
+      "slug": "grey"
+    },
+    {
+      "name": "Glep",
+      "domain": "glep.com",
+      "slug": "glep"
+    },
+    {
+      "name": "Dukesell",
+      "domain": "dukesell.com",
+      "slug": "dukesell"
+    },
+    {
+      "name": "SmartHelio",
+      "domain": "smarthelio.com",
+      "slug": "smarthelio"
+    },
+    {
+      "name": "Arintra",
+      "domain": "arintra.com",
+      "slug": "arintra"
+    },
+    {
+      "name": "Cash Flow Portal",
+      "domain": "cashflowportal.com",
+      "slug": "cash flow portal"
+    },
+    {
+      "name": "Cinder",
+      "domain": "cinder.ai",
+      "slug": "cinder"
+    },
+    {
+      "name": "Courtyard.io",
+      "domain": "courtyard.io",
+      "slug": "courtyard.io"
+    },
+    {
+      "name": "Broccoli AI",
+      "domain": "broccoli.com",
+      "slug": "broccoli ai"
+    },
+    {
+      "name": "Theneo",
+      "domain": "theneo.io",
+      "slug": "theneo"
+    },
+    {
+      "name": "IoTFlows Inc",
+      "domain": "iotflows.com",
+      "slug": "iotflows inc"
+    },
+    {
+      "name": "UNISON",
+      "domain": "in-unison.com",
+      "slug": "unison"
+    },
+    {
+      "name": "Spade",
+      "domain": "spade.com",
+      "slug": "spade"
+    },
+    {
+      "name": "GoJom",
+      "domain": "gojom.com",
+      "slug": "gojom"
+    },
+    {
+      "name": "Fleek",
+      "domain": "joinfleek.com",
+      "slug": "fleek"
+    },
+    {
+      "name": "Rally",
+      "domain": "rallyuxr.com",
+      "slug": "rally"
+    },
+    {
+      "name": "Humand",
+      "domain": "humand.co",
+      "slug": "humand"
+    },
+    {
+      "name": "Impossible Metals",
+      "domain": "impossiblemetals.com",
+      "slug": "impossible metals"
+    },
+    {
+      "name": "Offbeast",
+      "domain": "offbeast.com",
+      "slug": "offbeast"
+    },
+    {
+      "name": "GovDash",
+      "domain": "govdash.com",
+      "slug": "govdash"
+    },
+    {
+      "name": "KorrAI",
+      "domain": "korrai.com",
+      "slug": "korrai"
+    },
+    {
+      "name": "Cofactr",
+      "domain": "cofactr.com",
+      "slug": "cofactr"
+    },
+    {
+      "name": "Eventual",
+      "domain": "daft.ai",
+      "slug": "eventual"
+    },
+    {
+      "name": "Remi",
+      "domain": "remihq.com",
+      "slug": "remi"
+    },
+    {
+      "name": "Reality Defender",
+      "domain": "realitydefender.com",
+      "slug": "reality defender"
+    },
+    {
+      "name": "BBy",
+      "domain": "bbymilk.com",
+      "slug": "bby"
+    },
+    {
+      "name": "Medplum",
+      "domain": "medplum.com",
+      "slug": "medplum"
+    },
+    {
+      "name": "Pana",
+      "domain": "joinpana.com",
+      "slug": "pana"
+    },
+    {
+      "name": "Stream",
+      "domain": "stream.claims",
+      "slug": "stream"
+    },
+    {
+      "name": "Paces",
+      "domain": "paces.com",
+      "slug": "paces"
+    },
+    {
+      "name": "Two Dots",
+      "domain": "twodots.com",
+      "slug": "two dots"
+    },
+    {
+      "name": "Chariot",
+      "domain": "givechariot.com",
+      "slug": "chariot"
+    },
+    {
+      "name": "Devyce",
+      "domain": "devyce.com",
+      "slug": "devyce"
+    },
+    {
+      "name": "Pasito",
+      "domain": "pasito.ai",
+      "slug": "pasito"
+    },
+    {
+      "name": "Array Labs",
+      "domain": "arraylabs.io",
+      "slug": "array labs"
+    },
+    {
+      "name": "Fetii",
+      "domain": "fetii.com",
+      "slug": "fetii"
+    },
+    {
+      "name": "Boostly",
+      "domain": "boostly.com",
+      "slug": "boostly"
+    },
+    {
+      "name": "Novig",
+      "domain": "novig.com",
+      "slug": "novig"
+    },
+    {
+      "name": "Blee",
+      "domain": "blee.com",
+      "slug": "blee"
+    },
+    {
+      "name": "Juicebox",
+      "domain": "juicebox.ai",
+      "slug": "juicebox"
+    },
+    {
+      "name": "MaverickX",
+      "domain": "maverickx.com",
+      "slug": "maverickx"
+    },
+    {
+      "name": "Malama Health",
+      "domain": "heymalama.co",
+      "slug": "malama health"
+    },
+    {
+      "name": "NewsCatcher",
+      "domain": "newscatcherapi.com",
+      "slug": "newscatcher"
+    },
+    {
+      "name": "Provision",
+      "domain": "provision.com",
+      "slug": "provision"
+    },
+    {
+      "name": "Thera",
+      "domain": "getthera.com",
+      "slug": "thera"
+    },
+    {
+      "name": "Hedgehog",
+      "domain": "hedgehogfoods.com",
+      "slug": "hedgehog"
+    },
+    {
+      "name": "FlyCode",
+      "domain": "flycode.com",
+      "slug": "flycode"
+    },
+    {
+      "name": "Aurelian",
+      "domain": "aurelian.com",
+      "slug": "aurelian"
+    },
+    {
+      "name": "Metriport",
+      "domain": "metriport.com",
+      "slug": "metriport"
+    },
+    {
+      "name": "Quindar",
+      "domain": "quindar.space",
+      "slug": "quindar"
+    },
+    {
+      "name": "Ekho",
+      "domain": "ekho.com",
+      "slug": "ekho"
+    },
+    {
+      "name": "AiPrise",
+      "domain": "aiprise.com",
+      "slug": "aiprise"
+    },
+    {
+      "name": "nsave",
+      "domain": "nsave.com",
+      "slug": "nsave"
+    },
+    {
+      "name": "HOMLI",
+      "domain": "thehomli.com",
+      "slug": "homli"
+    },
+    {
+      "name": "Firecrawl",
+      "domain": "firecrawl.dev",
+      "slug": "firecrawl"
+    },
+    {
+      "name": "Wondercraft",
+      "domain": "wondercraft.ai",
+      "slug": "wondercraft"
+    },
+    {
+      "name": "Pump.co",
+      "domain": "pump.co",
+      "slug": "pump.co"
+    },
+    {
+      "name": "Knowtex",
+      "domain": "knowtex.ai",
+      "slug": "knowtex"
+    },
+    {
+      "name": "Kashin",
+      "domain": "kashin.app",
+      "slug": "kashin"
+    },
+    {
+      "name": "Cambio",
+      "domain": "cambio.ai",
+      "slug": "cambio"
+    },
+    {
+      "name": "Axle",
+      "domain": "axle.insure",
+      "slug": "axle"
+    },
+    {
+      "name": "Intuned",
+      "domain": "intunedhq.com",
+      "slug": "intuned"
+    },
+    {
+      "name": "Ping",
+      "domain": "letsping.com",
+      "slug": "ping"
+    },
+    {
+      "name": "Polymath Robotics",
+      "domain": "polymathrobotics.com",
+      "slug": "polymath robotics"
+    },
+    {
+      "name": "Avoca",
+      "domain": "avoca.ai",
+      "slug": "avoca"
+    },
+    {
+      "name": "Infisical",
+      "domain": "infisical.com",
+      "slug": "infisical"
+    },
+    {
+      "name": "Middleware",
+      "domain": "middleware.io",
+      "slug": "middleware"
+    },
+    {
+      "name": "Reflex",
+      "domain": "reflex.dev",
+      "slug": "reflex"
+    },
+    {
+      "name": "Trigger.dev",
+      "domain": "trigger.dev",
+      "slug": "trigger.dev"
+    },
+    {
+      "name": "Syncly",
+      "domain": "syncly.app",
+      "slug": "syncly"
+    },
+    {
+      "name": "Rollstack",
+      "domain": "rollstack.com",
+      "slug": "rollstack"
+    },
+    {
+      "name": "Concourse",
+      "domain": "concourse.ai",
+      "slug": "concourse"
+    },
+    {
+      "name": "Latent",
+      "domain": "latenthealth.com",
+      "slug": "latent"
+    },
+    {
+      "name": "Numeral",
+      "domain": "numeral.com",
+      "slug": "numeral"
+    },
+    {
+      "name": "Salient",
+      "domain": "trysalient.com",
+      "slug": "salient"
+    },
+    {
+      "name": "Tennr",
+      "domain": "tennr.com",
+      "slug": "tennr"
+    },
+    {
+      "name": "Omnistrate",
+      "domain": "omnistrate.com",
+      "slug": "omnistrate"
+    },
+    {
+      "name": "loopfour",
+      "domain": "loopfour.com",
+      "slug": "loopfour"
+    },
+    {
+      "name": "GovEagle",
+      "domain": "goveagle.com",
+      "slug": "goveagle"
+    },
+    {
+      "name": "Vooma",
+      "domain": "vooma.ai",
+      "slug": "vooma"
+    },
+    {
+      "name": "Pirros",
+      "domain": "pirros.com",
+      "slug": "pirros"
+    },
+    {
+      "name": "Cosine",
+      "domain": "cosine.sh",
+      "slug": "cosine"
+    },
+    {
+      "name": "Fours",
+      "domain": "fours.com",
+      "slug": "fours"
+    },
+    {
+      "name": "Kivo Health",
+      "domain": "kivohealth.com",
+      "slug": "kivo health"
+    },
+    {
+      "name": "Bluedot",
+      "domain": "thebluedot.co",
+      "slug": "bluedot"
+    },
+    {
+      "name": "Extend",
+      "domain": "extend.ai",
+      "slug": "extend"
+    },
+    {
+      "name": "Inkeep",
+      "domain": "inkeep.com",
+      "slug": "inkeep"
+    },
+    {
+      "name": "Truewind",
+      "domain": "truewind.ai",
+      "slug": "truewind"
+    },
+    {
+      "name": "222",
+      "domain": "222.place",
+      "slug": "222"
+    },
+    {
+      "name": "Hadrius",
+      "domain": "hadrius.com",
+      "slug": "hadrius"
+    },
+    {
+      "name": "Onshore",
+      "domain": "onshore.com",
+      "slug": "onshore"
+    },
+    {
+      "name": "Vitalize",
+      "domain": "vitalize.care",
+      "slug": "vitalize"
+    },
+    {
+      "name": "Hona",
+      "domain": "hona.com",
+      "slug": "hona"
+    },
+    {
+      "name": "Odigos Technologies Inc.",
+      "domain": "odigos.io",
+      "slug": "odigos technologies inc."
+    },
+    {
+      "name": "CombineHealth",
+      "domain": "combinehealth.ai",
+      "slug": "combinehealth"
+    },
+    {
+      "name": "Shekel Mobility",
+      "domain": "shekelmobility.com",
+      "slug": "shekel mobility"
+    },
+    {
+      "name": "Pylon",
+      "domain": "usepylon.com",
+      "slug": "pylon"
+    },
+    {
+      "name": "Conduit",
+      "domain": "getconduit.ai",
+      "slug": "conduit"
+    },
+    {
+      "name": "Vellum",
+      "domain": "vellum.ai",
+      "slug": "vellum"
+    },
+    {
+      "name": "Wallbit",
+      "domain": "wallbit.io",
+      "slug": "wallbit"
+    },
+    {
+      "name": "Vector",
+      "domain": "vector.co",
+      "slug": "vector"
+    },
+    {
+      "name": "Metal",
+      "domain": "metal.ai",
+      "slug": "metal"
+    },
+    {
+      "name": "Warp",
+      "domain": "warp.co",
+      "slug": "warp"
+    },
+    {
+      "name": "LiteLLM",
+      "domain": "litellm.ai",
+      "slug": "litellm"
+    },
+    {
+      "name": "Yuma AI",
+      "domain": "yuma.ai",
+      "slug": "yuma ai"
+    },
+    {
+      "name": "HockeyStack",
+      "domain": "hockeystack.com",
+      "slug": "hockeystack"
+    },
+    {
+      "name": "Artie",
+      "domain": "artie.com",
+      "slug": "artie"
+    },
+    {
+      "name": "Elyos AI",
+      "domain": "elyos.ai",
+      "slug": "elyos ai"
+    },
+    {
+      "name": "Hyperbound",
+      "domain": "hyperbound.ai",
+      "slug": "hyperbound"
+    },
+    {
+      "name": "Bland AI",
+      "domain": "bland.com",
+      "slug": "bland ai"
+    },
+    {
+      "name": "Readily",
+      "domain": "readily.ai",
+      "slug": "readily"
+    },
+    {
+      "name": "Casca",
+      "domain": "cascading.ai",
+      "slug": "casca"
+    },
+    {
+      "name": "Prosper",
+      "domain": "getprosper.ai",
+      "slug": "prosper"
+    },
+    {
+      "name": "Electric Air",
+      "domain": "electricair.io",
+      "slug": "electric air"
+    },
+    {
+      "name": "Craftwork",
+      "domain": "craftwork.com",
+      "slug": "craftwork"
+    },
+    {
+      "name": "Solve Intelligence",
+      "domain": "solveintelligence.com",
+      "slug": "solve intelligence"
+    },
+    {
+      "name": "Capi Money",
+      "domain": "capimoney.com",
+      "slug": "capi money"
+    },
+    {
+      "name": "Campfire",
+      "domain": "campfire.ai",
+      "slug": "campfire"
+    },
+    {
+      "name": "Terminal",
+      "domain": "withterminal.com",
+      "slug": "terminal"
+    },
+    {
+      "name": "Outset",
+      "domain": "outset.ai",
+      "slug": "outset"
+    },
+    {
+      "name": "FleetWorks",
+      "domain": "fleetworks.ai",
+      "slug": "fleetworks"
+    },
+    {
+      "name": "Decoda Health",
+      "domain": "decodahealth.com",
+      "slug": "decoda health"
+    },
+    {
+      "name": "Numen",
+      "domain": "numen.com",
+      "slug": "numen"
+    },
+    {
+      "name": "VetRec",
+      "domain": "vetrec.io",
+      "slug": "vetrec"
+    },
+    {
+      "name": "Maintouch",
+      "domain": "maintouch.com",
+      "slug": "maintouch"
+    },
+    {
+      "name": "Bretton AI",
+      "domain": "bretton.com",
+      "slug": "bretton ai"
+    },
+    {
+      "name": "AgentCollect",
+      "domain": "agentcollect.com",
+      "slug": "agentcollect"
+    },
+    {
+      "name": "Fortuna Health",
+      "domain": "fortunahealth.com",
+      "slug": "fortuna health"
+    },
+    {
+      "name": "Letter AI",
+      "domain": "letter.ai",
+      "slug": "letter ai"
+    },
+    {
+      "name": "Kobalt Labs",
+      "domain": "kobaltlabs.com",
+      "slug": "kobalt labs"
+    },
+    {
+      "name": "Bolto",
+      "domain": "bolto.com",
+      "slug": "bolto"
+    },
+    {
+      "name": "Flint",
+      "domain": "flintk12.com",
+      "slug": "flint"
+    },
+    {
+      "name": "VectorShift",
+      "domain": "vectorshift.ai",
+      "slug": "vectorshift"
+    },
+    {
+      "name": "Sendblue",
+      "domain": "sendblue.com",
+      "slug": "sendblue"
+    },
+    {
+      "name": "SyntheticFi",
+      "domain": "syntheticfi.com",
+      "slug": "syntheticfi"
+    },
+    {
+      "name": "Inventive AI",
+      "domain": "inventive.ai",
+      "slug": "inventive ai"
+    },
+    {
+      "name": "Sant\u00e9",
+      "domain": "santehq.com",
+      "slug": "sant\u00e9"
+    },
+    {
+      "name": "HappyRobot",
+      "domain": "happyrobot.ai",
+      "slug": "happyrobot"
+    },
+    {
+      "name": "Strada",
+      "domain": "getstrada.com",
+      "slug": "strada"
+    },
+    {
+      "name": "Trayd",
+      "domain": "buildtrayd.com",
+      "slug": "trayd"
+    },
+    {
+      "name": "dili",
+      "domain": "dili.com",
+      "slug": "dili"
+    },
+    {
+      "name": "Giga",
+      "domain": "giga.ai",
+      "slug": "giga"
+    },
+    {
+      "name": "AiSDR",
+      "domain": "aisdr.com",
+      "slug": "aisdr"
+    },
+    {
+      "name": "Foundation",
+      "domain": "buildwithfoundation.com",
+      "slug": "foundation"
+    },
+    {
+      "name": "Healthtech 1",
+      "domain": "healthtech1.uk",
+      "slug": "healthtech 1"
+    },
+    {
+      "name": "Driver",
+      "domain": "driver.ai",
+      "slug": "driver"
+    },
+    {
+      "name": "Gumloop",
+      "domain": "gumloop.com",
+      "slug": "gumloop"
+    },
+    {
+      "name": "Greptile",
+      "domain": "greptile.com",
+      "slug": "greptile"
+    },
+    {
+      "name": "Ubicloud",
+      "domain": "ubicloud.com",
+      "slug": "ubicloud"
+    },
+    {
+      "name": "Reducto",
+      "domain": "reducto.ai",
+      "slug": "reducto"
+    },
+    {
+      "name": "Momentic",
+      "domain": "momentic.ai",
+      "slug": "momentic"
+    },
+    {
+      "name": "Alex",
+      "domain": "alex.com",
+      "slug": "alex"
+    },
+    {
+      "name": "Garage",
+      "domain": "shopgarage.com",
+      "slug": "garage"
+    },
+    {
+      "name": "PointOne",
+      "domain": "pointone.com",
+      "slug": "pointone"
+    },
+    {
+      "name": "Arini",
+      "domain": "arini.ai",
+      "slug": "arini"
+    },
+    {
+      "name": "FurtherAI",
+      "domain": "furtherai.com",
+      "slug": "furtherai"
+    },
+    {
+      "name": "SuretyNow",
+      "domain": "suretynow.com",
+      "slug": "suretynow"
+    },
+    {
+      "name": "Artisan",
+      "domain": "artisan.co",
+      "slug": "artisan"
+    },
+    {
+      "name": "Greenboard",
+      "domain": "greenboard.com",
+      "slug": "greenboard"
+    },
+    {
+      "name": "Trellis AI",
+      "domain": "runtrellis.com",
+      "slug": "trellis ai"
+    },
+    {
+      "name": "Zaymo",
+      "domain": "zaymo.com",
+      "slug": "zaymo"
+    },
+    {
+      "name": "Respan",
+      "domain": "respan.ai",
+      "slug": "respan"
+    },
+    {
+      "name": "Clarion",
+      "domain": "clarionhealth.com",
+      "slug": "clarion"
+    },
+    {
+      "name": "Tamarind Bio",
+      "domain": "tamarind.bio",
+      "slug": "tamarind bio"
+    },
+    {
+      "name": "Open",
+      "domain": "open.cx",
+      "slug": "open"
+    },
+    {
+      "name": "CodeAnt AI",
+      "domain": "codeant.ai",
+      "slug": "codeant ai"
+    },
+    {
+      "name": "Astro Mechanica",
+      "domain": "astromecha.co",
+      "slug": "astro mechanica"
+    },
+    {
+      "name": "Toma",
+      "domain": "toma.so",
+      "slug": "toma"
+    },
+    {
+      "name": "Conduit",
+      "domain": "conduit.ai",
+      "slug": "conduit"
+    },
+    {
+      "name": "OffDeal",
+      "domain": "offdeal.io",
+      "slug": "offdeal"
+    },
+    {
+      "name": "JustAI",
+      "domain": "getjust.ai",
+      "slug": "justai"
+    },
+    {
+      "name": "Model ML",
+      "domain": "modelml.com",
+      "slug": "model ml"
+    },
+    {
+      "name": "Cleva",
+      "domain": "getcleva.com",
+      "slug": "cleva"
+    },
+    {
+      "name": "Stacksync",
+      "domain": "stacksync.com",
+      "slug": "stacksync"
+    },
+    {
+      "name": "Terrakotta",
+      "domain": "terrakotta.ai",
+      "slug": "terrakotta"
+    },
+    {
+      "name": "Rove",
+      "domain": "rove.com",
+      "slug": "rove"
+    },
+    {
+      "name": "Retell AI",
+      "domain": "retellai.com",
+      "slug": "retell ai"
+    },
+    {
+      "name": "Deepnight",
+      "domain": "deepnight.com",
+      "slug": "deepnight"
+    },
+    {
+      "name": "Miden",
+      "domain": "miden.co",
+      "slug": "miden"
+    },
+    {
+      "name": "Datacurve",
+      "domain": "datacurve.ai",
+      "slug": "datacurve"
+    },
+    {
+      "name": "Spur",
+      "domain": "spurtest.com",
+      "slug": "spur"
+    },
+    {
+      "name": "Healia",
+      "domain": "healiahealth.com",
+      "slug": "healia"
+    },
+    {
+      "name": "RetailReady",
+      "domain": "retailreadyai.com",
+      "slug": "retailready"
+    },
+    {
+      "name": "Coval",
+      "domain": "coval.dev",
+      "slug": "coval"
+    },
+    {
+      "name": "Domu Technology Inc.",
+      "domain": "domu.ai",
+      "slug": "domu technology inc."
+    },
+    {
+      "name": "mdhub",
+      "domain": "mdhub.ai",
+      "slug": "mdhub"
+    },
+    {
+      "name": "ClaimSorted",
+      "domain": "claimsorted.com",
+      "slug": "claimsorted"
+    },
+    {
+      "name": "Entangl",
+      "domain": "entangl.com",
+      "slug": "entangl"
+    },
+    {
+      "name": "Codes Health",
+      "domain": "codeshealth.com",
+      "slug": "codes health"
+    },
+    {
+      "name": "Corgi",
+      "domain": "corgi.com",
+      "slug": "corgi"
+    },
+    {
+      "name": "Sauna",
+      "domain": "sauna.ai",
+      "slug": "sauna"
+    },
+    {
+      "name": "Tandem",
+      "domain": "tandemspace.com",
+      "slug": "tandem"
+    },
+    {
+      "name": "Weave Robotics",
+      "domain": "weaverobotics.com",
+      "slug": "weave robotics"
+    },
+    {
+      "name": "Pulse",
+      "domain": "runpulse.com",
+      "slug": "pulse"
+    },
+    {
+      "name": "d_model",
+      "domain": "dmodel.ai",
+      "slug": "d_model"
+    },
+    {
+      "name": "TaxGPT",
+      "domain": "taxgpt.com",
+      "slug": "taxgpt"
+    },
+    {
+      "name": "Anthrogen",
+      "domain": "anthrogen.com",
+      "slug": "anthrogen"
+    },
+    {
+      "name": "Kastle",
+      "domain": "kastle.ai",
+      "slug": "kastle"
+    },
+    {
+      "name": "Conveo",
+      "domain": "conveo.ai",
+      "slug": "conveo"
+    },
+    {
+      "name": "Clearly AI",
+      "domain": "clearly-ai.com",
+      "slug": "clearly ai"
+    },
+    {
+      "name": "Saturn",
+      "domain": "saturnos.com",
+      "slug": "saturn"
+    },
+    {
+      "name": "FINNY AI",
+      "domain": "finny.com",
+      "slug": "finny ai"
+    },
+    {
+      "name": "Guardian RF",
+      "domain": "guardianrf.com",
+      "slug": "guardian rf"
+    },
+    {
+      "name": "Oway",
+      "domain": "oway.io",
+      "slug": "oway"
+    },
+    {
+      "name": "Usul",
+      "domain": "usul.com",
+      "slug": "usul"
+    },
+    {
+      "name": "No Logo",
+      "domain": "nologo.com",
+      "slug": "no logo"
+    },
+    {
+      "name": "Arva AI",
+      "domain": "arva.ai",
+      "slug": "arva ai"
+    },
+    {
+      "name": "Merlin AI",
+      "domain": "merlinai.co",
+      "slug": "merlin ai"
+    },
+    {
+      "name": "Delineate",
+      "domain": "delineate.pro",
+      "slug": "delineate"
+    },
+    {
+      "name": "Cekura",
+      "domain": "cekura.ai",
+      "slug": "cekura"
+    },
+    {
+      "name": "Crustdata",
+      "domain": "crustdata.com",
+      "slug": "crustdata"
+    },
+    {
+      "name": "CollectWise",
+      "domain": "collectwise.com",
+      "slug": "collectwise"
+    },
+    {
+      "name": "Laminar",
+      "domain": "laminar.com",
+      "slug": "laminar"
+    },
+    {
+      "name": "Ember",
+      "domain": "embercopilot.ai",
+      "slug": "ember"
+    },
+    {
+      "name": "Contrario",
+      "domain": "contrario.ai",
+      "slug": "contrario"
+    },
+    {
+      "name": "Toothy AI",
+      "domain": "toothy.ai",
+      "slug": "toothy ai"
+    },
+    {
+      "name": "Weave",
+      "domain": "weaveos.com",
+      "slug": "weave"
+    },
+    {
+      "name": "SalesPatriot",
+      "domain": "salespatriot.com",
+      "slug": "salespatriot"
+    },
+    {
+      "name": "HUD",
+      "domain": "hud.ai",
+      "slug": "hud"
+    },
+    {
+      "name": "Bindwell",
+      "domain": "bindwell.com",
+      "slug": "bindwell"
+    },
+    {
+      "name": "Mundo AI",
+      "domain": "mundoai.world",
+      "slug": "mundo ai"
+    },
+    {
+      "name": "Valkai",
+      "domain": "valkai.com",
+      "slug": "valkai"
+    },
+    {
+      "name": "Harper",
+      "domain": "harperinsure.com",
+      "slug": "harper"
+    },
+    {
+      "name": "Artificial Societies",
+      "domain": "societies.ai",
+      "slug": "artificial societies"
+    },
+    {
+      "name": "AfterQuery",
+      "domain": "afterquery.com",
+      "slug": "afterquery"
+    },
+    {
+      "name": "Mastra",
+      "domain": "mastra.ai",
+      "slug": "mastra"
+    },
+    {
+      "name": "Forge Automation",
+      "domain": "forgeautomation.ca",
+      "slug": "forge automation"
+    },
+    {
+      "name": "QFEX",
+      "domain": "qfex.com",
+      "slug": "qfex"
+    },
+    {
+      "name": "Synthio Labs",
+      "domain": "synthiolabs.com",
+      "slug": "synthio labs"
+    },
+    {
+      "name": "Auctor",
+      "domain": "getauctor.com",
+      "slug": "auctor"
+    },
+    {
+      "name": "Ticket Wallet",
+      "domain": "ticketwallet.com",
+      "slug": "ticket wallet"
+    },
+    {
+      "name": "Casco",
+      "domain": "casco.com",
+      "slug": "casco"
+    },
+    {
+      "name": "throxy",
+      "domain": "throxy.com",
+      "slug": "throxy"
+    },
+    {
+      "name": "Third Chair",
+      "domain": "usethirdchair.com",
+      "slug": "third chair"
+    },
+    {
+      "name": "Linewise",
+      "domain": "linewise.io",
+      "slug": "linewise"
+    },
+    {
+      "name": "GETASAP",
+      "domain": "getasap.us",
+      "slug": "getasap"
+    },
+    {
+      "name": "Wafer",
+      "domain": "wafer.ai",
+      "slug": "wafer"
+    },
+    {
+      "name": "Albacore Inc.",
+      "domain": "albacore.inc",
+      "slug": "albacore inc."
+    },
+    {
+      "name": "KERNEL",
+      "domain": "kernel.sh",
+      "slug": "kernel"
+    },
+    {
+      "name": "Vulcan Technologies",
+      "domain": "vulcan.ai",
+      "slug": "vulcan technologies"
+    },
+    {
+      "name": "Nox Metals",
+      "domain": "noxmetals.com",
+      "slug": "nox metals"
+    },
+    {
+      "name": "F2",
+      "domain": "f2.ai",
+      "slug": "f2"
+    },
+    {
+      "name": "Uplane",
+      "domain": "uplane.com",
+      "slug": "uplane"
+    },
+    {
+      "name": "Wardstone",
+      "domain": "wardstone.us",
+      "slug": "wardstone"
+    },
+    {
+      "name": "Sunflower",
+      "domain": "sunflowerclinic.com",
+      "slug": "sunflower"
+    },
+    {
+      "name": "Icarus",
+      "domain": "icarus.one",
+      "slug": "icarus"
+    },
+    {
+      "name": "Beyond Reach Labs",
+      "domain": "beyondreachlabs.com",
+      "slug": "beyond reach labs"
+    },
+    {
+      "name": "9 Mothers",
+      "domain": "9mothers.com",
+      "slug": "9 mothers"
+    },
+    {
+      "name": "Human Archive",
+      "domain": "humanarchive.ai",
+      "slug": "human archive"
+    },
+    {
+      "name": "Pocket",
+      "domain": "heypocket.com",
+      "slug": "pocket"
+    },
+    {
+      "name": "Balance",
+      "domain": "getbalance.ai",
+      "slug": "balance"
+    },
+    {
+      "name": "Vela",
+      "domain": "tryvela.ai",
+      "slug": "vela"
+    },
+    {
+      "name": "Hub Labs",
+      "domain": "hub.xyz",
+      "slug": "hub labs"
+    },
+    {
+      "name": "Synphony",
+      "domain": "synphony.co",
+      "slug": "synphony"
+    },
+    {
+      "name": "Amboras",
+      "domain": "amboras.com",
+      "slug": "amboras"
+    },
+    {
+      "name": "Arzana",
+      "domain": "arzana.com",
+      "slug": "arzana"
+    },
+    {
+      "name": "Isengard Industries Inc",
+      "domain": "isengardindustries.com",
+      "slug": "isengard industries inc"
+    },
+    {
+      "name": "Synara",
+      "domain": "synaraops.com",
+      "slug": "synara"
+    },
+    {
+      "name": "Perit.AI",
+      "domain": "perit.ai",
+      "slug": "perit.ai"
+    }
+  ]
+}

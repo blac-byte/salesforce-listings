@@ -1,0 +1,10 @@
+# .gitignore
+
+ycombinator_seeds.csv
+text
+smoke_test.py
+csv_to_json.py
+
+
+.venv
+venv
