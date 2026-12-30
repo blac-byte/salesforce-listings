@@ -10,7 +10,7 @@ import httpx
 from ddgs import DDGS
 
 
-with open("test_companies.json", mode="r", encoding="utf-8") as f:
+with open("ycombinator_seed.json", mode="r", encoding="utf-8") as f:
     data = json.load(f)
     TEST_COMPANIES = data["firms"]
 

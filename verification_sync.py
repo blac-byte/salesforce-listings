@@ -6,21 +6,21 @@ import json
 
 from ddgs import DDGS
 
-with open("test_companies.json", mode="r", encoding="utf-8") as f:
+with open("ycombinator_seed.json", mode="r", encoding="utf-8") as f:
     data = json.load(f)
     TEST_COMPANIES = data["firms"]
 
-# TEST_COMPANIES = [
-#     {
-#       "name": "Rescale",
-#       "domain": "rescale.com",
-#       "slug": "rescale"
-#     },
-#     {
-#       "name": "Shoptiques",
-#       "domain": "shoptiques.com",
-#       "slug": "shoptiques"
-#     }]
+TEST_COMPANIES = [
+    {
+      "name": "Rescale",
+      "domain": "rescale.com",
+      "slug": "rescale"
+    },
+    {
+      "name": "Shoptiques",
+      "domain": "shoptiques.com",
+      "slug": "shoptiques"
+    }]
 
 SF_KEYWORDS = [
     "salesforce", "sales cloud", "service cloud", "marketing cloud",
