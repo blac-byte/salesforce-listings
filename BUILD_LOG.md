@@ -13,3 +13,8 @@
     3. Parsing multiple job boards
 
     YCombinator is finite. Job boards seem to be the most promising along with tech directories like the UK one
+
+
+### 30-12-2026
+- Facing errors in decision_makers, ddg is limiting linkedin exposures.
+  SearXNG docker instance as solution

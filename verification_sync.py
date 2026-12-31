@@ -6,21 +6,21 @@ import json
 
 from ddgs import DDGS
 
-with open("ycombinator_seed.json", mode="r", encoding="utf-8") as f:
+with open("inc5k_2024.json", mode="r", encoding="utf-8") as f:
     data = json.load(f)
     TEST_COMPANIES = data["firms"]
 
-TEST_COMPANIES = [
-    {
-      "name": "Rescale",
-      "domain": "rescale.com",
-      "slug": "rescale"
-    },
-    {
-      "name": "Shoptiques",
-      "domain": "shoptiques.com",
-      "slug": "shoptiques"
-    }]
+# TEST_COMPANIES = [
+#     {
+#       "name": "Rescale",
+#       "domain": "rescale.com",
+#       "slug": "rescale"
+#     },
+#     {
+#       "name": "Shoptiques",
+#       "domain": "shoptiques.com",
+#       "slug": "shoptiques"
+#     }]
 
 SF_KEYWORDS = [
     "salesforce", "sales cloud", "service cloud", "marketing cloud",
@@ -132,14 +132,14 @@ def run():
 
             elapsed = time.perf_counter() - t0
 
-            print(f"\n[{c['name']}] ({c['domain']}) — {elapsed:.2f}s")
-            print(f"  1. DNS/SPF    : {spf or 'None'}")
-            print(f"  2. Tenant URL : live={tenant['live']} (HTTP {tenant['status']} -> {tenant.get('final_url', '')})")
-            print(f"  3. ATS Jobs   : ATS={ats['ats']} | SF Roles={ats['sf_job_count']} {ats['sample_roles']}")
-            print(f"  4. Decision Makers:")
-            for p in people:
-                print(f"       -> {p}")
-
+            if spf!=[] or tenant['live']:
+                print(f"\n[{c['name']}] ({c['domain']}) — {elapsed:.2f}s")
+                print(f"  1. DNS/SPF    : {spf or 'None'}")
+                print(f"  2. Tenant URL : live={tenant['live']} (HTTP {tenant['status']} -> {tenant.get('final_url', '')})")
+                print(f"  3. ATS Jobs   : ATS={ats['ats']} | SF Roles={ats['sf_job_count']} {ats['sample_roles']}")
+                print(f"  4. Decision Makers:")
+                for p in people:
+                    print(f"       -> {p}")
             time.sleep(random.uniform(1.5, 2.5))
 
 
