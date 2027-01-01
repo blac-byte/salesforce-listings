@@ -1,9 +1,7 @@
 # .gitignore
 
-ycombinator_seeds.csv
 text
 test.py
-csv_to_json.py
 
 
 .venv

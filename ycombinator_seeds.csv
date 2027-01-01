@@ -1,0 +1,961 @@
+company_name,domain,country,team_size,industry
+CircuitHub,circuithub.com,UK,58,Industrials
+HireArt,hireart.com,US,90,B2B
+Rescale,rescale.com,US,250,B2B
+Shoptiques,shoptiques.com,US,51,Consumer
+Apollo,apollographql.com,US,200,B2B
+HackerRank,hackerrank.com,US,300,B2B
+OneSignal,onesignal.com,US,150,B2B
+Streak,streak.com,US,35,B2B
+Quartzy,quartzy.com,US,100,Healthcare
+AgileMD,agilemd.com,US,19,Healthcare
+LeadGenius,leadgenius.com,US,50,B2B
+MixRank,mixrank.com,US,31,B2B
+Imgix,imgix.com,US,34,B2B
+Vidyard,vidyard.com,US,201,B2B
+SingleStore,singlestore.com,US,150,B2B
+Talkable,talkable.com,US,76,B2B
+Tremendous,tremendous.com,US,150,Fintech
+GOAT Group,goatgroup.com,US,1600,Consumer
+DemandSphere,demandsphere.com,US,40,B2B
+Docker,docker.com,US,201,B2B
+inDinero,indinero.com,US,250,B2B
+OwnLocal,ownlocal.com,US,45,B2B
+Mixpanel,mixpanel.com,US,410,B2B
+Olark,olark.com,US,15,B2B
+Volantio,volantio.com,US,19,B2B
+Poll Everywhere,polleverywhere.com,US,70,B2B
+RescueTime,rescuetime.com,US,15,B2B
+Scribd,scribd.com,US,300,Consumer
+Rainforest,rainforestqa.com,US,40,B2B
+HealthSherpa,healthsherpa.com,US,220,Healthcare
+Mattermost,mattermost.com,US,120,B2B
+Zentail,zentail.com,US,30,B2B
+SmartAsset,smartasset.com,US,210,Fintech
+Upwave,upwave.com,US,50,B2B
+Submittable,submittable.com,US,302,B2B
+Zapier,zapier.com,US,700,B2B
+BackerKit,backerkit.com,US,42,B2B
+Benchling,benchling.com,US,750,B2B
+Flightfox,flightfox.com,US,25,B2B
+Plivo,plivo.com,US,320,B2B
+Padlet,padlet.com,US,65,B2B
+Fivetran,fivetran.com,US,1200,B2B
+InfluxData,influxdata.com,US,210,B2B
+RADAR,goradar.com,US,120,B2B
+SimplyInsured,simplyinsured.com,US,35,Healthcare
+Wefunder,wefunder.com,US,35,Fintech
+Goldbelly,goldbelly.com,US,125,Consumer
+EasyPost,easypost.com,US,51,B2B
+Cratejoy,cratejoy.com,US,51,B2B
+Panorama Education,panoramaed.com,US,350,Education
+Lob,lob.com,US,150,B2B
+True Link,truelinkfinancial.com,US,100,Fintech
+Webflow,webflow.com,US,600,B2B
+Ambition,ambition.com,US,55,B2B
+CareMessage,caremessage.org,US,45,Healthcare
+Bellabeat,bellabeat.com,US,134,Consumer
+Cambly,cambly.com,US,200,Education
+Noora Health,noorahealth.org,US,500,Healthcare
+CodeCombat,codecombat.com,US,45,Education
+MBX,mbx.co,US,150,Consumer
+PiinPoint,piinpoint.com,US,20,B2B
+Povio,povio.com,US,250,B2B
+Snapdocs,snapdocs.com,US,285,Real Estate and Construction
+Guesty,guesty.com,US,800,Real Estate and Construction
+Algolia,algolia.com,US,810,B2B
+GBatteries,gbatteries.com,US,25,Industrials
+MixerBox,mixerbox.com,US,30,Consumer
+Dyspatch,dyspatch.io,US,20,B2B
+Checkr,checkr.com,US,800,B2B
+Flaviar,flaviar.com,US,60,Consumer
+Protocol Labs,protocol.ai,US,130,B2B
+Alchemy,alchemynano.com,US,25,Industrials
+Permutive,permutive.com,UK,205,B2B
+PicnicAI,picnic.ai,US,100,Healthcare
+SFOX,sfox.com,US,60,Fintech
+Hive,hive.co,US,65,B2B
+Front,front.com,US,385,B2B
+Helion Energy,helionenergy.com,US,150,Industrials
+Qventus,qventus.com,US,230,Healthcare
+Akido Labs,akidolabs.com,US,1000,Healthcare
+Mezmo,mezmo.com,US,172,B2B
+Magic,getmagic.com,US,350,B2B
+Bright,thinkbright.mx,US,100,Industrials
+Numerion Labs,numerionlabs.ai,US,67,Healthcare
+Zeitview,zeitview.com,US,200,Industrials
+Bankjoy,bankjoy.com,US,60,Fintech
+Platzi,platzi.com,US,123,B2B
+ReadMe,readme.com,US,52,B2B
+SIRUM,sirum.org,US,15,Unspecified
+Tempo,tempo.fit,US,158,Healthcare
+Makrwatch,makrwatch.com,US,19,B2B
+Cleanly,cleanly.com,US,200,Consumer
+Zenflow,zenflow.com,US,18,Healthcare
+Replika,replika.ai,US,28,Consumer
+NimbleRx,nimblerx.com,US,130,Healthcare
+Mashgin,mashgin.com,US,150,B2B
+Lugg,lugg.com,US,50,Consumer
+Teleport,goteleport.com,US,255,B2B
+Ironclad,ironcladapp.com,US,700,B2B
+New Story,newstoryhomes.org,US,20,Real Estate and Construction
+Gemnote,gemnote.com,US,40,B2B
+SnapMagic,snapmagic.com,US,23,B2B
+Heroic Labs,heroiclabs.com,UK,21,Consumer
+Reach,reachpower.com,US,45,Industrials
+Tesorio,tesorio.com,US,53,B2B
+Verge Genomics,vergegenomics.com,US,50,Healthcare
+Bodyport,bodyport.com,US,19,Healthcare
+GiveCampus,go.givecampus.com,US,130,Education
+Zeplin,zeplin.io,UK,140,B2B
+Fountain,fountain.com,US,200,B2B
+Plate IQ,plateiq.com,UK,200,Fintech
+Scentbird,scentbird.com,US,165,Consumer
+Font Awesome,fontawesome.com,US,17,B2B
+Go1,go1.com,US,650,B2B
+The Ticket Fairy,ticketfairy.com,US,30,Consumer
+TetraScience,tetrascience.com,US,100,Healthcare
+Bitmovin,bitmovin.com,US,145,B2B
+Instawork,instawork.com,US,500,B2B
+Eight Sleep,eightsleep.com,US,100,Consumer
+Human Interest,humaninterest.com,US,765,B2B
+Mux,mux.com,US,95,B2B
+Lattice,lattice.com,US,540,B2B
+Deepgram,deepgram.com,US,280,B2B
+Chatfuel,chatfuel.com,US,53,B2B
+GetAccept,getaccept.com,US,200,B2B
+Tovala,tovala.com,US,375,Consumer
+MagicBus,magicbus.io,US,18,Consumer
+Mason,bymason.com,US,65,B2B
+Outschool,outschool.com,US,107,Education
+Petcube,petcube.com,US,51,Consumer
+Daily,daily.co,US,126,B2B
+Focal Systems,focal.systems,UK,170,B2B
+Copia,gocopia.com,US,20,B2B
+PocketSuite,pocketsuite.io,US,30,B2B
+Revl,revl.com,US,22,B2B
+Opentrons,opentrons.com,US,300,Healthcare
+Castle,castle.io,US,20,B2B
+Function of Beauty,functionofbeauty.com,US,300,Consumer
+Luciq (formerly Instabug),luciq.ai,US,250,B2B
+Podium,podium.com,US,1000,B2B
+Salt Security,salt.security,US,200,B2B
+Apollo.io,apollo.io,US,800,B2B
+Thunkable,thunkable.com,US,40,B2B
+Lynks,lynks.com,US,40,Consumer
+Gecko Robotics,geckorobotics.com,US,230,Industrials
+FightCamp,joinfightcamp.com,US,64,Consumer
+Sendbird,sendbird.com,US,300,B2B
+Relativity Space,relativityspace.com,US,2500,Industrials
+Boom,boomsupersonic.com,US,227,Industrials
+Astranis,astranis.com,US,500,Industrials
+Lygos,lygos.com,US,55,Healthcare
+Qvin,qvin.com,US,30,Healthcare
+Vetcove,vetcove.com,US,170,B2B
+Joy,withjoy.com,US,100,Consumer
+Raptor Maps,raptormaps.com,US,75,Industrials
+Rose Rocket,roserocket.com,US,165,B2B
+Instrumentl,instrumentl.com,US,100,B2B
+Nova Credit,novacredit.com,US,100,Fintech
+OneChronos,onechronos.com,US,90,Fintech
+The Flex Company,flexfits.com,US,28,Consumer
+Women Who Code,womenwhocode.com,US,25,Unspecified
+Multiply Labs,multiplylabs.com,US,36,Industrials
+New Incentives,newincentives.org,US,51,Unspecified
+Legalist,legalist.com,US,40,Fintech
+HiOperator,hioperator.com,US,200,B2B
+GoGoGrandparent,gogograndparent.com,US,50,Consumer
+Squire Technologies,getsquire.com,US,150,Consumer
+Athelas,athelas.com,US,1000,Healthcare
+Validere,validere.com,US,110,Industrials
+Curtsy,curtsyapp.com,US,15,Consumer
+SmartPath,joinsmartpath.com,US,16,Fintech
+Ready Education,readyeducation.com,US,54,Consumer
+Circa,circa.co,US,21,B2B
+Scale AI,scale.com,US,500,B2B
+Yoshi Mobility,yoshimobility.com,US,125,Consumer
+People.ai,people.ai,US,300,B2B
+Elemeno Health,elemenohealth.com,US,25,Healthcare
+Expo,expo.dev,US,75,B2B
+ClassDojo,classdojo.com,US,100,Education
+Speak,speak.com,US,40,Consumer
+Rippling,rippling.com,US,2500,B2B
+Extern,extern.com,US,30,Consumer
+REZI,rentrezi.com,US,31,Real Estate and Construction
+Ledger Investing,ledgerinvesting.com,US,85,Fintech
+Clipboard,clipboardworks.com,US,1000,Consumer
+RankScience,rankscience.com,US,16,B2B
+Ambient.ai,ambient.ai,US,150,B2B
+Snappr,snappr.com,US,250,B2B
+Mednet,themednet.org,US,35,Healthcare
+"Veryfi, Inc.",veryfi.com,US,70,B2B
+Tolemi,tolemi.com,US,20,Real Estate and Construction
+Collectly,collectly.co,US,106,Healthcare
+Bulk MRO Industrial Supply,bulkmro.com,US,170,B2B
+Solugen,solugen.com,US,200,Healthcare
+Plane,plane.com,US,30,B2B
+Reliance Health,getreliancehealth.com,US,384,Healthcare
+AON3D,aon3d.com,US,40,Industrials
+BIOS Health,bios.health,UK,45,Healthcare
+NanoNets,nanonets.com,US,102,B2B
+Faire,faire.com,US,900,B2B
+Ridecell,ridecell.com,US,88,B2B
+The Centre for Effective Altruism,effectivealtruism.org,UK,15,Unspecified
+"Lively, Inc.",livelyme.com,US,195,Healthcare
+Helix Nanotechnologies,helixnano.com,US,22,Healthcare
+Retool,retool.com,US,300,B2B
+ACLU,aclu.org,US,501,Unspecified
+Jerry,jerry.ai,US,225,Fintech
+Skyways,skyways.com,US,33,Industrials
+Long Term Stock Exchange,ltse.com,US,68,Fintech
+Nobell Foods,nobellfoods.com,US,58,Consumer
+VergeSense,vergesense.com,US,70,Real Estate and Construction
+Bloom Institute of Technology,bloomtech.com,US,50,Education
+UpCodes,up.codes,US,35,Real Estate and Construction
+Standard AI,standard.ai,US,150,B2B
+Roofr,roofr.com,US,40,Consumer
+Nimble,hirenimble.com,US,25,Education
+Flock Safety,flocksafety.com,US,1000,B2B
+Relationship Hero,relationshiphero.com,US,100,Consumer
+Advano,advano.io,US,25,Industrials
+Prelim,prelim.com,US,49,Fintech
+Upfort,upfort.com,US,38,B2B
+Rabbet,rabbet.com,US,23,Real Estate and Construction
+Cairns Health,cairns.ai,US,17,Healthcare
+Pyka,flypyka.com,US,75,Industrials
+Flowspace,flow.space,US,48,B2B
+Sourceress,sourceress.com,US,35,B2B
+OneLocal,onelocal.com,US,90,B2B
+Muzz,muzz.com,UK,104,Consumer
+May Mobility,maymobility.com,US,260,Industrials
+Zendar,zendar.io,US,45,Industrials
+AssemblyAI,assemblyai.com,US,65,B2B
+Just Appraised,justappraised.com,US,40,Government
+Proven Group,provenskincare.com,US,40,Consumer
+Quantstamp,quantstamp.com,US,80,B2B
+Spellbrush,spellbrush.com,US,30,Consumer
+Blueberry Pediatrics,blueberrypediatrics.com,US,15,Healthcare
+Shogun,getshogun.com,US,90,B2B
+Jasper.ai,jasper.ai,US,195,B2B
+Assembly,assembly.com,US,25,B2B
+Fondo,fondo.com,US,80,B2B
+Sixfold Bioscience,sixfold.bio,UK,27,Healthcare
+CoinTracker,cointracker.com,US,70,Fintech
+NEXGENT,ngt.academy,US,25,Education
+Promise,promise-pay.com,US,80,Government
+Modern Health,modernhealth.com,US,375,Healthcare
+Nuvocargo,nuvocargo.com,US,100,B2B
+Vanta,vanta.com,US,700,B2B
+LUS Brands,lusbrands.com,US,20,Consumer
+BioRender,biorender.com,US,250,B2B
+Sourcify,sourcify.com,US,15,B2B
+Evolve (makers of Podcast App & Rest),getrest.app,US,23,Consumer
+Let's Do This,letsdothis.com,UK,75,Consumer
+Acely,acely.com,US,30,Education
+Treasury Prime,treasuryprime.com,US,100,Fintech
+Gainful,gainful.com,US,30,Consumer
+Weekend (fmr. Volley),weekend.com,US,80,Consumer
+Substack,substack.com,US,90,B2B
+Pelago,pelagohealth.com,US,180,Healthcare
+Tilt (f.k.a. Delphia),tilt.io,US,25,Fintech
+SafetyWing,safetywing.com,US,130,Fintech
+OpenSea,opensea.io,US,75,Consumer
+ArchForm,archform.com,US,23,Healthcare
+ZBiotics,zbiotics.com,US,22,Healthcare
+Culture Biosciences,culturebiosciences.com,US,40,Healthcare
+Observe.AI,observe.ai,US,240,B2B
+Tarjimly (acquired),tarjimly.org,US,20,Healthcare
+Anjuna,anjuna.io,US,55,B2B
+CaptivateIQ,captivateiq.com,US,280,B2B
+Swayable,swayable.com,US,30,B2B
+Replit,replit.com,US,65,B2B
+Snackpass,snackpass.co,US,38,Consumer
+Curebase,curebase.ai,US,27,Healthcare
+Honeylove,honeylove.com,US,100,Consumer
+OWNY,owny.com,US,15,Fintech
+Within,within.ai,US,128,B2B
+C16 Biosciences,c16bio.com,US,35,Healthcare
+Modern Treasury,moderntreasury.com,US,160,B2B
+Verse Medical,versemedical.com,US,250,Healthcare
+RevenueCat,revenuecat.com,US,160,B2B
+Activeloop,activeloop.ai,US,15,B2B
+Titan,titan.com,US,40,Fintech
+Inscribe,inscribe.ai,US,35,B2B
+JITX,jitx.com,US,18,Industrials
+Quo (fka OpenPhone),quo.com,US,125,B2B
+The Good Food Institute,gfi.org,US,110,Consumer
+Meru Health,meruhealth.com,US,55,Healthcare
+Embeddables,embeddables.com,US,23,B2B
+64x Bio,64xbio.com,US,25,Healthcare
+Pocket Worlds,pocketworlds.com,US,100,Consumer
+Easol,easol.com,UK,70,B2B
+Corvus Robotics,corvus-robotics.com,US,30,Industrials
+Duffel,duffel.com,UK,55,Consumer
+UBITS,ubits.com,US,300,B2B
+"DreamCraft Entertainment, Inc.",dreamcraft.com,US,23,Consumer
+CB Therapeutics,cbthera.com,US,18,Healthcare
+Pine Park Health,pineparkhealth.com,US,75,Healthcare
+Mytos,mytos.bio,UK,26,Healthcare
+BlueCargo,bluecargo.io,US,35,B2B
+Alpha Vantage,alphavantage.co,US,25,Fintech
+Papa,papa.com,US,500,Healthcare
+Canary Technologies,canarytechnologies.com,US,450,B2B
+Prodigal,prodigaltech.com,US,99,Fintech
+Names & Faces,namesandfaces.com,US,20,B2B
+Nestor,nestorup.com,US,20,B2B
+Eden,edenmed.com,US,100,Healthcare
+Helicarrier (prev Buycoins),helicarrier.studio,UK,30,Fintech
+Mutiny,mutinyhq.com,US,20,B2B
+Leena AI,leena.ai,US,500,B2B
+Oxygen,getoxygen.com,US,68,Fintech
+SPATE,spate.nyc,US,25,B2B
+Enveritas,enveritas.org,US,60,Industrials
+LemonBox,lemonbox.com,US,20,Healthcare
+Culdesac,culdesac.com,US,100,Real Estate and Construction
+Overview,overview.ai,US,40,Industrials
+Trexo Robotics,trexorobotics.com,US,30,Healthcare
+Positive,positive.co,US,47,Consumer
+Keeper,keepertax.com,US,16,Fintech
+Kalshi,kalshi.com,US,125,Fintech
+Centaur,centaur.ai,US,45,Healthcare
+FLOWER CO.,flowercompany.com,US,30,Consumer
+BrainKey,brainkey.ai,US,20,Healthcare
+MedCrypt,medcrypt.co,US,16,Healthcare
+Windwalk,windwalk.com,US,25,Consumer
+Middesk,middesk.com,US,140,B2B
+GoLinks,golinks.io,US,70,B2B
+PatternFast (prior: Tailornova/Couturme),patternfast.com,US,23,B2B
+Community Phone Company,communityphone.org,US,101,Consumer
+Nabis,nabis.com,US,700,B2B
+AI Insurance,aiinsurance.io,US,16,Fintech
+Switchboard,onswitchboard.com,US,24,B2B
+Ashby,ashbyhq.com,US,110,B2B
+Probably Genetic,probablygenetic.com,US,17,Healthcare
+Superorder,superorder.com,US,30,B2B
+Bunkerhill Health,bunkerhillhealth.com,US,30,Healthcare
+Handle,handle.com,US,203,Real Estate and Construction
+Mobot,mobot.io,US,40,B2B
+Landed,gotlanded.com,US,50,B2B
+Axel Travel,helloaxel.com,US,20,Consumer
+"Volta Labs, Inc.",voltalabs.com,US,50,Healthcare
+Heart Aerospace,heartaerospace.com,US,50,Industrials
+Dagger,dagger.io,UK,22,B2B
+Our World in Data,ourworldindata.org,UK,19,Education
+Alpaca,alpaca.markets,US,550,Fintech
+AmpUp,ampup.io,US,45,Consumer
+NALA,nala.com,UK,168,Fintech
+Beacons,beacons.ai,US,25,Consumer
+Keynua,keynua.com,US,15,B2B
+Emi Labs,emilabs.ai,US,50,B2B
+Glide,glideapps.com,US,46,B2B
+VotingWorks,voting.works,US,18,Government
+Globe,globe.exchange,UK,20,Fintech
+Verto,vertofx.com,UK,170,Fintech
+"OutRival, Inc.",outrival.com,US,15,B2B
+1910,1910.ai,US,20,Healthcare
+Prometheus,prometheusfuels.com,US,25,Industrials
+Numero,numero.ai,US,15,Fintech
+rct AI,rct.ai,US,40,Consumer
+Atlas,atlascard.com,US,25,Fintech
+NaturAll Club,naturallclub.com,US,17,Consumer
+Buy Me a Coffee,buymeacoffee.com,UK,30,Consumer
+Shef,shef.com,US,70,Consumer
+Prenda,prenda.com,US,15,Education
+Vouch,vouch.us,US,190,Fintech
+Apero Health,aperohealth.com,US,24,Healthcare
+Method Financial,methodfi.com,US,50,Fintech
+Legacy,givelegacy.com,US,35,Healthcare
+Juno College of Technology,junocollege.com,US,30,Education
+Odeko,odeko.com,US,371,B2B
+Short Story,shortstorybox.com,US,120,Consumer
+Zeal,zeal.com,US,45,Fintech
+Hype and Vice,hypeandvice.com,US,55,Consumer
+Genecis Bio,genecis.co,US,30,Industrials
+Pair Team,pairteam.com,US,500,Healthcare
+Lucid Bots,lucidbots.com,US,77,Industrials
+TRM Labs,trmlabs.com,US,400,B2B
+Prolific,prolific.com,UK,180,B2B
+UpEquity,upequity.com,US,90,Real Estate and Construction
+Green Canopy NODE,greencanopynode.com,US,31,Real Estate and Construction
+Canix,canix.com,US,22,B2B
+Rainbow,rainbow.me,US,28,Fintech
+Flo,joinflo.com,US,50,B2B
+DirectShifts,directshifts.com,US,72,Healthcare
+Arpeggio Bio,arpeggiobio.com,US,20,Healthcare
+CoLab,colabsoftware.com,US,150,B2B
+LineLeap,lineleap.com,US,50,Consumer
+Ramen VR,ramenvr.com,US,15,Consumer
+Hightouch,hightouch.com,US,800,B2B
+Trella,trella.app,US,50,B2B
+Recidiviz,recidiviz.org,US,120,Government
+InEvent,inevent.com,US,150,B2B
+Freshpaint,freshpaint.io,US,120,B2B
+Mudafy,mudafy.com,US,75,Real Estate and Construction
+zeroheight,zeroheight.com,UK,55,B2B
+Curri,curri.com,US,300,Real Estate and Construction
+treble.ai,treble.ai,US,38,B2B
+Coco Wallet,cocowallet.app,US,50,Fintech
+Wonderly,wonderly.com,US,75,B2B
+GitStart,gitstart.com,US,19,B2B
+Sequence Bio,sequencebio.com,US,52,Healthcare
+Karat Financial,trykarat.com,US,25,Fintech
+Accord,inaccord.com,US,20,B2B
+Paragon,useparagon.com,US,48,B2B
+Porter,porter.run,US,18,B2B
+Pulley,pulley.com,US,68,B2B
+MindsDB,mindsdb.com,US,41,B2B
+Ophelia,ophelia.com,US,250,Healthcare
+Segmed,segmed.ai,US,32,Healthcare
+Explo,explo.co,US,24,B2B
+Taiv,taiv.tv,US,40,B2B
+Tough Commerce,toughcommerce.com,US,21,Real Estate and Construction
+Perceptive Technologies,perceptive.io,US,25,Healthcare
+Handoff,handoff.ai,US,20,Real Estate and Construction
+H1,h1.co,US,500,Healthcare
+Datasaur,datasaur.ai,US,60,B2B
+Haven,havenservicing.com,US,15,Fintech
+SINAI,sinai.com,US,50,Industrials
+Eze,ezeit.ai,US,32,B2B
+Benepass,benepass.com,US,130,B2B
+Grain,trygrain.com,US,30,Fintech
+Fly.io,fly.io,US,48,B2B
+Tienda Crypto,tiendacrypto.com,US,37,Fintech
+Whatnot,whatnot.com,US,1500,Consumer
+Medicare Vox (fka Fair Square),medicarevox.com,US,20,Healthcare
+General Proximity,generalproximity.bio,US,15,Healthcare
+Ello,ello.com,US,45,Education
+Cortex,cortex.io,US,100,B2B
+Release,release.com,US,26,B2B
+BuildBuddy,buildbuddy.io,US,15,B2B
+Vori,vori.com,US,29,B2B
+Kinter,kinter.ai,US,30,B2B
+Candid Health,candidhealth.com,US,200,Healthcare
+PostHog,posthog.com,US,150,B2B
+AIOS,aiosmedical.notion.site,US,100,Healthcare
+Junction,junction.com,UK,19,Healthcare
+Recurrency,recurrency.com,US,50,B2B
+PostEra,postera.ai,US,40,Healthcare
+Zeo Route Planner,zeorouteplanner.com,US,15,B2B
+HireSweet,hiresweet.com,US,27,B2B
+Raycast,raycast.com,UK,27,B2B
+Angle Health,anglehealth.com,US,100,Fintech
+OpenBiome,openbiome.org,US,70,Healthcare
+SOMATIC,getsomatic.com,US,31,Industrials
+Thndr,thndr.app,US,235,Fintech
+Swipe Technologies,getswipe.com,UK,20,Fintech
+ElectroNeek,electroneek.com,US,175,B2B
+BeGo,bego.ai,US,65,B2B
+STARK BANK,starkbank.com,US,70,Fintech
+Handl,handl.ai,US,29,B2B
+Nomic Bio,nomic.bio,US,100,Healthcare
+Stable,usestable.com,US,60,B2B
+Recall.ai,recall.ai,US,30,B2B
+Living Carbon,livingcarbon.com,US,40,Industrials
+Airbyte,airbyte.com,US,90,B2B
+Humanly,humanly.io,US,30,B2B
+Gas Pos,gaspos.co,US,15,Fintech
+Ansa Biotechnologies,ansabio.com,US,72,Healthcare
+Ochre Bio,ochre-bio.com,UK,50,Healthcare
+Algen Biotechnologies,algenbio.com,US,17,Healthcare
+Zip,ziphq.com,US,500,B2B
+Increase,increase.com,US,40,Fintech
+Luminai,luminai.com,US,50,B2B
+Jeeves,tryjeeves.com,US,150,Fintech
+Roboflow,roboflow.com,US,150,B2B
+inFeedo AI,infeedo.ai,US,150,B2B
+Datafold,datafold.com,US,30,B2B
+Lightdash,lightdash.com,UK,23,B2B
+Blue Onion,blueonion.ai,US,27,B2B
+Dripos,dripos.com,US,35,Fintech
+AtoB,atob.com,US,75,Fintech
+RingMD,ring.md,US,32,Government
+Seam,seam.co,US,25,B2B
+VenoStent,venostent.com,US,17,Healthcare
+Novel,trynovel.com,US,15,Fintech
+Pave,pave.com,US,170,B2B
+Hypotenuse AI,hypotenuse.ai,US,15,B2B
+Synapticure,synapticure.com,US,115,Healthcare
+Kernal Biologics,kernalbio.com,US,20,Healthcare
+Swif.ai UEM,swif.ai,US,20,B2B
+Arist,arist.co,US,23,B2B
+Blissway,blissway.com,US,22,Government
+doola,doola.com,US,43,B2B
+Seal,seal.run,UK,40,B2B
+Bits,getbits.app,UK,25,Fintech
+Atomic,atomicvest.com,US,70,B2B
+Osmind,osmind.org,US,55,Healthcare
+Daybreak Health,daybreakhealth.com,US,20,Healthcare
+Mesh,mesh.ai,US,50,B2B
+Nextera Robotics | DIDGE.ai,nexterarobotics.com,US,20,Industrials
+Vitable Health,vitablehealth.com,US,60,Healthcare
+Balance,getbalance.com,US,70,Fintech
+BIK,bik.ai,US,55,B2B
+Notabene,notabene.id,US,47,B2B
+Kingdom,kingdomsuperculture.com,US,21,Healthcare
+Flint,withflint.com,US,50,Healthcare
+TyltGO,tyltgo.com,US,15,B2B
+Formal,formal.ai,US,25,B2B
+Laylo,laylo.com,US,24,B2B
+HENRY,soyhenry.com,US,100,B2B
+Arketa,arketa.com,US,55,B2B
+CarbonChain,carbonchain.com,UK,16,Industrials
+SockSoho,socksoho.com,US,22,Consumer
+Ready,ready.net,US,75,Government
+Taktile,taktile.com,US,150,B2B
+Draftwise,draftwise.com,US,50,B2B
+Afriex,afriexapp.com,US,55,Fintech
+Lendtable,lendtable.com,US,20,Fintech
+Glimpse,tryglimpse.com,US,52,B2B
+Mozart Data,mozartdata.com,US,24,B2B
+Inspectify,inspectify.com,US,75,Real Estate and Construction
+Zuddl,zuddl.com,US,120,B2B
+Finch,tryfinch.com,US,73,B2B
+Fieldguide,fieldguide.com,US,250,B2B
+Heron,herondata.io,US,60,Fintech
+Future Fields,futurefields.io,US,34,Healthcare
+SiPhox Health,siphoxhealth.com,US,63,Healthcare
+Gilgamesh Pharmaceuticals,gilgameshpharmaceutical.com,US,15,Healthcare
+Abacum,abacum.ai,US,125,B2B
+cloud humans,cloudhumans.com,US,30,B2B
+gaiia,gaiia.com,US,100,B2B
+Atomic Industries,atomic.industries,US,60,Industrials
+authzed,authzed.com,US,31,B2B
+Humaans,humaans.io,UK,48,B2B
+Albedo,albedo.com,US,55,Industrials
+DreamWorld,playdreamworld.com,US,30,Consumer
+Howdy.com,howdy.com,US,140,B2B
+MedMe Health,medmehealth.com,US,60,Healthcare
+Spokn,getspokn.com,US,20,B2B
+Hapi,hapi.trade,US,45,Fintech
+SigNoz,signoz.io,US,38,B2B
+arnata,arnata.com,US,15,B2B
+ModernLoop,modernloop.io,US,15,B2B
+Pibit.ai,pibit.ai,US,200,Fintech
+Nourish,nourish.com,US,400,Healthcare
+Moichor,moichor.com,US,29,Healthcare
+SpruceID,spruceid.com,US,25,Government
+Encord,encord.com,UK,150,B2B
+Valink Therapeutics,valinktx.com,US,15,Healthcare
+Sivo,sivo.com,US,15,Fintech
+Axle Health,axlehealth.com,US,28,Healthcare
+Cyble,cyble.com,US,197,B2B
+Gridware,gridware.io,US,125,Industrials
+Version Story Compare,versionstory.com,US,30,B2B
+Firstbase.io,firstbase.io,US,50,B2B
+Per Diem,tryperdiem.com,US,25,B2B
+Aviron Interactive,avironactive.com,US,90,Consumer
+Camber,camber.health,US,101,Healthcare
+Lendflow,lendflow.com,US,55,Fintech
+Vapi,vapi.ai,US,50,B2B
+Topkey,topkey.io,US,17,B2B
+Mindee,mindee.com,UK,60,B2B
+Anima,animahealth.com,UK,20,Healthcare
+Popl,popl.co,US,70,B2B
+Rinsed,rinsed.com,US,80,B2B
+Remora,remoracarbon.com,US,45,Industrials
+LiveFlow,liveflow.com,US,51,B2B
+Hudu,hudu.com,US,26,B2B
+Great Question,greatquestion.co,US,41,B2B
+Datrics,datrics.ai,US,22,Healthcare
+Coderhouse,coderhouse.com,US,70,Education
+OpenCode,opencode.ai,US,24,B2B
+Darrow,darrow.ai,US,95,B2B
+Topline Pro,toplinepro.com,US,28,B2B
+Quicknode,quicknode.com,US,115,B2B
+Resquared,re2.ai,US,40,B2B
+Tractian,tractian.com,US,530,Industrials
+Solo,solosuit.com,US,25,Fintech
+clicOH,clicoh.com,US,155,B2B
+Stoke Space,stokespace.com,US,305,Industrials
+InpharmD,inpharmd.com,US,16,Healthcare
+Tint,tint.ai,US,40,Fintech
+Slash,slash.com,US,70,Fintech
+Phoenix,phoenix.ca,US,70,Healthcare
+Feroot Security,feroot.com,US,24,B2B
+Lamar Health,lamarhealth.com,US,15,Healthcare
+Soraban,soraban.com,US,50,B2B
+Stayflexi,business.stayflexi.com,US,58,B2B
+Ontop,getontop.com,US,128,Fintech
+FlutterFlow,flutterflow.io,US,55,B2B
+Foster,foster.co,US,15,Consumer
+OlaClick,olaclick.com,US,30,Consumer
+Spline,spline.design,US,25,B2B
+REGENT,regentcraft.com,US,40,Industrials
+Gigs,gigs.com,US,150,B2B
+Prospa,getprospa.com,UK,70,Fintech
+peopleCQ,peoplecq.com,US,85,Fintech
+UPchieve,upchieve.org,US,15,Education
+Navattic,navattic.com,US,40,B2B
+MarqVision,marqvision.com,US,200,B2B
+Moonvalley,moonvalley.com,US,95,Consumer
+Triomics,triomics.com,US,50,Healthcare
+H3X Technologies,h3x.tech,US,58,Industrials
+SwiftSku,swiftsku.com,US,35,B2B
+Shepherd,shepherdinsurance.com,US,60,Fintech
+Terra API,tryterra.co,US,25,B2B
+Palla,palla.com,US,30,Fintech
+Openlayer,openlayer.com,US,25,B2B
+Slope,slopepay.com,US,16,Fintech
+Inversion Space,inversionspace.com,US,100,Industrials
+Reframe,joinreframeapp.com,US,35,Healthcare
+AOA Dx,aoadx.com,US,25,Healthcare
+Talus Bio,talus.bio,US,16,Healthcare
+Superwall,superwall.com,US,25,B2B
+Yummy,yummysuperapp.com,US,260,Consumer
+Serif Health,serifhealth.com,US,25,Healthcare
+Customily,customily.com,US,30,B2B
+Rootly,rootly.com,US,75,B2B
+Replo,replo.app,US,20,B2B
+ARQ,arqfinance.com,UK,100,Fintech
+Confido,confidotech.com,US,65,B2B
+Parallel Bio,parallel.bio,US,20,Healthcare
+Advantage Club,advantageclub.co,US,220,B2B
+MobileBoost,mobileboost.io,US,15,B2B
+Double,doublehq.com,US,80,B2B
+Bite Ninja,biteninja.com,US,20,B2B
+Anakin,anakin.io,US,70,B2B
+InstaKin,instakin.com,US,15,Fintech
+Union54,union54.com,US,17,Fintech
+Lago,getlago.com,US,27,B2B
+Forage,joinforage.com,US,66,Fintech
+Tavus,tavus.io,US,75,B2B
+Brite,britebenefits.com,US,30,B2B
+Awesomic,awesomic.com,US,150,B2B
+Kodex,kodexglobal.com,US,30,B2B
+Aqua,investwithaqua.com,US,23,Fintech
+Onebrief,onebrief.com,US,200,B2B
+Govly,govly.com,US,30,Government
+testRigor,testrigor.com,US,25,B2B
+Monet,monet.com.co,US,42,Fintech
+Truss,trusspayments.com,US,15,Fintech
+Scispot,scispot.com,US,30,B2B
+LemFi,lemfi.com,UK,500,Fintech
+ShipBlu,shipblu.com,US,300,B2B
+CoLoop,coloop.ai,UK,16,B2B
+OneSchema,oneschema.co,US,20,B2B
+Aleph Solutions (Alephee),alephee.com,US,60,B2B
+KaiPod Learning,kaipodlearning.com,US,27,Education
+Aleph,getaleph.com,US,30,B2B
+Digistain,digistain.co.uk,UK,40,Healthcare
+Freterium,freterium.com,US,21,B2B
+Adaptyv,adaptyvbio.com,US,25,Healthcare
+Meticulous,meticulous.ai,UK,15,B2B
+Coast,trycoast.com,US,35,B2B
+Bolster,bolsterbuilt.com,US,25,Real Estate and Construction
+Mach9,mach9.ai,US,25,B2B
+RMFG,rmfg.com,US,25,Industrials
+Chari,chari.com,US,100,Consumer
+Infina,infina.vn,US,50,Fintech
+Genomelink,genomelink.io,US,15,Healthcare
+Genuity,gogenuity.com,US,31,B2B
+Waterplan,waterplan.com,US,20,B2B
+Ferveret,ferveret.com,US,16,Industrials
+Pylon,pylonump.com,US,72,B2B
+Sensible Biotechnologies,sensible.bio,UK,55,Healthcare
+Storylane,storylane.io,US,55,B2B
+ContraForce,contraforce.com,US,15,B2B
+Abatable,abatable.com,UK,35,Industrials
+Plai,plai.io,US,20,B2B
+VedaBio,vedabio.com,US,30,Healthcare
+Stepful,stepful.com,US,120,B2B
+Turion Space,turionspace.com,US,15,Industrials
+Charge Robotics,chargerobotics.com,US,25,Industrials
+Nash,usenash.com,US,40,B2B
+Amenli,amenli.com,US,65,Fintech
+Exa,exa.ai,US,75,B2B
+Sully,sully.ai,US,44,B2B
+Careerist,careerist.cc,US,100,Education
+Wyvern,wyvern.space,US,26,Industrials
+GrowthBook,growthbook.io,US,46,B2B
+Agave,useagave.com,US,50,B2B
+Sieve,sievedata.com,US,34,B2B
+Selia,selia.co,US,20,Healthcare
+PolicyFly,policyfly.com,US,30,Fintech
+Hubble Network,hubble.com,US,50,Industrials
+Craniometrix,craniometrix.com,US,64,Healthcare
+Shinkei Systems,shinkei.systems,US,80,Industrials
+Stably AI (Orca),orca.dev,US,25,B2B
+Fleetzero,fleetzero.com,US,40,Industrials
+Gym Class,gymclass.com,US,20,Consumer
+Seabound,seabound.co,UK,18,Industrials
+Dynamo AI,dynamo.ai,US,40,B2B
+Invert,invertbio.com,US,25,Healthcare
+Aspora,aspora.com,UK,85,Fintech
+Vendoo,vendoo.co,US,55,Consumer
+Ankr Health,ankr.us,US,30,Healthcare
+Unlayer,unlayer.com,US,35,B2B
+Complif,complif.com,US,100,B2B
+Agentnoon,agentnoon.com,US,16,B2B
+LanceDB,lancedb.com,US,35,B2B
+SnapTrade,snaptrade.com,US,17,Fintech
+Reforged Labs,reforgedlabs.com,US,19,B2B
+Axis,axis.xyz,US,15,B2B
+Flagright,flagright.com,US,58,B2B
+Gauss,gauss.money,US,16,Fintech
+IOMETE,iomete.com,US,25,B2B
+Mintlify,mintlify.com,US,75,B2B
+PermitFlow,permitflow.com,US,80,Real Estate and Construction
+Velt,velt.dev,US,15,B2B
+Cogram,cogram.com,US,15,B2B
+Enlightra,enlightra.com,US,22,Industrials
+Curacel,curacel.co,UK,30,Fintech
+Agency,getagency.com,US,50,B2B
+Grey,grey.co,US,15,Fintech
+Glep,glep.com,US,30,Fintech
+Dukesell,dukesell.com,US,15,B2B
+SmartHelio,smarthelio.com,US,25,B2B
+Arintra,arintra.com,US,50,Healthcare
+Cash Flow Portal,cashflowportal.com,US,19,Real Estate and Construction
+Cinder,cinder.ai,US,30,B2B
+Courtyard.io,courtyard.io,US,90,Consumer
+Broccoli AI,broccoli.com,US,85,B2B
+Theneo,theneo.io,US,25,B2B
+IoTFlows Inc,iotflows.com,US,60,B2B
+UNISON,in-unison.com,US,15,Consumer
+Spade,spade.com,US,30,Fintech
+GoJom,gojom.com,US,140,Real Estate and Construction
+Fleek,joinfleek.com,UK,100,B2B
+Rally,rallyuxr.com,US,33,B2B
+Humand,humand.co,US,270,B2B
+Impossible Metals,impossiblemetals.com,US,20,Industrials
+Offbeast,offbeast.com,US,15,Consumer
+GovDash,govdash.com,US,56,Government
+KorrAI,korrai.com,US,20,Industrials
+Cofactr,cofactr.com,US,15,B2B
+Eventual,daft.ai,US,18,B2B
+Remi,remihq.com,US,170,Real Estate and Construction
+Reality Defender,realitydefender.com,US,54,B2B
+BBy,bbymilk.com,US,70,Healthcare
+Medplum,medplum.com,US,20,Healthcare
+Pana,joinpana.com,US,25,Fintech
+Stream,stream.claims,US,15,Fintech
+Paces,paces.com,US,48,Industrials
+Two Dots,twodots.com,US,28,Fintech
+Chariot,givechariot.com,US,24,Fintech
+Devyce,devyce.com,UK,20,B2B
+Pasito,pasito.ai,US,20,Fintech
+Array Labs,arraylabs.io,US,30,Industrials
+Fetii,fetii.com,US,50,Consumer
+Boostly,boostly.com,US,50,B2B
+Novig,novig.com,US,55,Consumer
+Blee,blee.com,US,15,Fintech
+Juicebox,juicebox.ai,US,130,B2B
+MaverickX,maverickx.com,US,30,Industrials
+Malama Health,heymalama.co,US,35,Healthcare
+NewsCatcher,newscatcherapi.com,UK,22,B2B
+Provision,provision.com,US,19,B2B
+Thera,getthera.com,US,15,B2B
+Hedgehog,hedgehogfoods.com,US,50,Industrials
+FlyCode,flycode.com,US,17,Fintech
+Aurelian,aurelian.com,US,45,B2B
+Metriport,metriport.com,US,29,Healthcare
+Quindar,quindar.space,US,91,B2B
+Ekho,ekho.com,US,30,B2B
+AiPrise,aiprise.com,US,65,Fintech
+nsave,nsave.com,UK,20,Fintech
+HOMLI,thehomli.com,US,20,Real Estate and Construction
+Firecrawl,firecrawl.dev,US,46,B2B
+Wondercraft,wondercraft.ai,UK,15,B2B
+Pump.co,pump.co,US,75,Fintech
+Knowtex,knowtex.ai,US,35,Healthcare
+Kashin,kashin.app,US,45,Fintech
+Cambio,cambio.ai,US,60,Real Estate and Construction
+Axle,axle.insure,US,20,Fintech
+Intuned,intunedhq.com,US,15,B2B
+Ping,letsping.com,US,20,Fintech
+Polymath Robotics,polymathrobotics.com,US,25,Industrials
+Avoca,avoca.ai,US,85,B2B
+Infisical,infisical.com,US,85,B2B
+Middleware,middleware.io,US,40,B2B
+Reflex,reflex.dev,US,15,B2B
+Trigger.dev,trigger.dev,UK,17,B2B
+Syncly,syncly.app,US,15,B2B
+Rollstack,rollstack.com,US,25,B2B
+Concourse,concourse.ai,US,15,B2B
+Latent,latenthealth.com,US,140,Healthcare
+Numeral,numeral.com,US,130,B2B
+Salient,trysalient.com,US,90,B2B
+Tennr,tennr.com,US,302,B2B
+Omnistrate,omnistrate.com,US,25,B2B
+loopfour,loopfour.com,US,20,Fintech
+GovEagle,goveagle.com,US,25,Government
+Vooma,vooma.ai,US,40,B2B
+Pirros,pirros.com,US,44,B2B
+Cosine,cosine.sh,UK,35,B2B
+Fours,fours.com,US,76,B2B
+Kivo Health,kivohealth.com,US,40,Healthcare
+Bluedot,thebluedot.co,US,15,Fintech
+Extend,extend.ai,US,25,B2B
+Inkeep,inkeep.com,US,18,B2B
+Truewind,truewind.ai,US,30,B2B
+222,222.place,US,28,Consumer
+Hadrius,hadrius.com,US,80,Fintech
+Onshore,onshore.com,US,86,B2B
+Vitalize,vitalize.care,US,28,Healthcare
+Hona,hona.com,US,32,B2B
+Odigos Technologies Inc.,odigos.io,US,16,B2B
+CombineHealth,combinehealth.ai,US,15,Healthcare
+Shekel Mobility,shekelmobility.com,US,30,B2B
+Pylon,usepylon.com,US,120,B2B
+Conduit,getconduit.ai,US,15,B2B
+Vellum,vellum.ai,US,23,B2B
+Wallbit,wallbit.io,US,17,Fintech
+Vector,vector.co,US,20,B2B
+Metal,metal.ai,US,17,B2B
+Warp,warp.co,US,80,B2B
+LiteLLM,litellm.ai,US,20,B2B
+Yuma AI,yuma.ai,US,26,B2B
+HockeyStack,hockeystack.com,US,32,B2B
+Artie,artie.com,US,20,B2B
+Elyos AI,elyos.ai,UK,20,B2B
+Hyperbound,hyperbound.ai,US,30,B2B
+Bland AI,bland.com,US,65,B2B
+Readily,readily.ai,US,20,Healthcare
+Casca,cascading.ai,US,40,Fintech
+Prosper,getprosper.ai,US,60,B2B
+Electric Air,electricair.io,US,18,Real Estate and Construction
+Craftwork,craftwork.com,US,50,Real Estate and Construction
+Solve Intelligence,solveintelligence.com,UK,70,B2B
+Capi Money,capimoney.com,UK,40,Fintech
+Campfire,campfire.ai,US,190,B2B
+Terminal,withterminal.com,US,17,B2B
+Outset,outset.ai,US,120,B2B
+FleetWorks,fleetworks.ai,US,20,B2B
+Decoda Health,decodahealth.com,US,19,Healthcare
+Numen,numen.com,US,21,Healthcare
+VetRec,vetrec.io,US,45,B2B
+Maintouch,maintouch.com,US,15,B2B
+Bretton AI,bretton.com,US,55,Fintech
+AgentCollect,agentcollect.com,US,42,Fintech
+Fortuna Health,fortunahealth.com,US,40,Healthcare
+Letter AI,letter.ai,US,70,B2B
+Kobalt Labs,kobaltlabs.com,US,18,B2B
+Bolto,bolto.com,US,20,B2B
+Flint,flintk12.com,US,18,Education
+VectorShift,vectorshift.ai,US,30,B2B
+Sendblue,sendblue.com,US,50,B2B
+SyntheticFi,syntheticfi.com,US,25,Fintech
+Inventive AI,inventive.ai,US,15,B2B
+Santé,santehq.com,US,20,B2B
+HappyRobot,happyrobot.ai,US,80,B2B
+Strada,getstrada.com,US,16,B2B
+Trayd,buildtrayd.com,US,34,B2B
+dili,dili.com,US,15,B2B
+Giga,giga.ai,US,30,B2B
+AiSDR,aisdr.com,US,34,B2B
+Foundation,buildwithfoundation.com,US,20,Real Estate and Construction
+Healthtech 1,healthtech1.uk,UK,50,Healthcare
+Driver,driver.ai,US,15,B2B
+Gumloop,gumloop.com,US,44,B2B
+Greptile,greptile.com,US,35,B2B
+Ubicloud,ubicloud.com,US,15,B2B
+Reducto,reducto.ai,US,30,B2B
+Momentic,momentic.ai,US,18,B2B
+Alex,alex.com,US,30,B2B
+Garage,shopgarage.com,US,45,B2B
+PointOne,pointone.com,US,35,B2B
+Arini,arini.ai,US,17,Healthcare
+FurtherAI,furtherai.com,US,36,B2B
+SuretyNow,suretynow.com,US,20,Fintech
+Artisan,artisan.co,US,50,B2B
+Greenboard,greenboard.com,US,35,Fintech
+Trellis AI,runtrellis.com,US,55,B2B
+Zaymo,zaymo.com,US,20,B2B
+Respan,respan.ai,US,16,B2B
+Clarion,clarionhealth.com,US,16,Healthcare
+Tamarind Bio,tamarind.bio,US,20,B2B
+Open,open.cx,US,22,B2B
+CodeAnt AI,codeant.ai,US,30,B2B
+Astro Mechanica,astromecha.co,US,52,Industrials
+Toma,toma.so,US,25,B2B
+Conduit,conduit.ai,US,24,B2B
+OffDeal,offdeal.io,US,25,B2B
+JustAI,getjust.ai,US,15,B2B
+Model ML,modelml.com,UK,180,B2B
+Cleva,getcleva.com,US,30,Fintech
+Stacksync,stacksync.com,US,34,B2B
+Terrakotta,terrakotta.ai,US,15,B2B
+Rove,rove.com,US,32,Consumer
+Retell AI,retellai.com,US,50,B2B
+Deepnight,deepnight.com,US,16,Industrials
+Miden,miden.co,UK,19,Fintech
+Datacurve,datacurve.ai,US,25,B2B
+Spur,spurtest.com,US,15,B2B
+Healia,healiahealth.com,US,50,Fintech
+RetailReady,retailreadyai.com,US,16,B2B
+Coval,coval.dev,US,25,B2B
+Domu Technology Inc.,domu.ai,US,95,B2B
+mdhub,mdhub.ai,US,25,Healthcare
+ClaimSorted,claimsorted.com,US,50,Fintech
+Entangl,entangl.com,US,22,B2B
+Codes Health,codeshealth.com,US,45,B2B
+Corgi,corgi.com,US,600,Fintech
+Sauna,sauna.ai,US,20,Consumer
+Tandem,tandemspace.com,US,22,B2B
+Weave Robotics,weaverobotics.com,US,26,Industrials
+Pulse,runpulse.com,US,25,B2B
+d_model,dmodel.ai,US,30,B2B
+TaxGPT,taxgpt.com,US,45,B2B
+Anthrogen,anthrogen.com,US,15,Healthcare
+Kastle,kastle.ai,US,17,B2B
+Conveo,conveo.ai,UK,90,B2B
+Clearly AI,clearly-ai.com,US,17,B2B
+Saturn,saturnos.com,UK,18,Fintech
+FINNY AI,finny.com,US,35,Fintech
+Guardian RF,guardianrf.com,US,15,Industrials
+Oway,oway.io,US,16,B2B
+Usul,usul.com,US,15,Government
+No Logo,nologo.com,US,15,B2B
+Arva AI,arva.ai,US,20,B2B
+Merlin AI,merlinai.co,US,19,B2B
+Delineate,delineate.pro,US,20,B2B
+Cekura,cekura.ai,US,15,B2B
+Crustdata,crustdata.com,US,30,B2B
+CollectWise,collectwise.com,US,22,Fintech
+Laminar,laminar.com,US,15,B2B
+Ember,embercopilot.ai,US,25,Healthcare
+Contrario,contrario.ai,US,20,B2B
+Toothy AI,toothy.ai,US,15,Healthcare
+Weave,weaveos.com,US,20,B2B
+SalesPatriot,salespatriot.com,US,30,B2B
+HUD,hud.ai,US,24,B2B
+Bindwell,bindwell.com,US,24,Healthcare
+Mundo AI,mundoai.world,US,30,B2B
+Valkai,valkai.com,US,17,Healthcare
+Harper,harperinsure.com,US,25,Fintech
+Artificial Societies,societies.ai,UK,18,B2B
+AfterQuery,afterquery.com,US,30,B2B
+Mastra,mastra.ai,US,30,B2B
+Forge Automation,forgeautomation.ca,US,21,Industrials
+QFEX,qfex.com,US,21,Fintech
+Synthio Labs,synthiolabs.com,US,29,Healthcare
+Auctor,getauctor.com,US,30,B2B
+Ticket Wallet,ticketwallet.com,US,20,B2B
+Casco,casco.com,US,20,B2B
+throxy,throxy.com,UK,55,B2B
+Third Chair,usethirdchair.com,US,19,B2B
+Linewise,linewise.io,US,25,Industrials
+GETASAP,getasap.us,US,30,B2B
+Wafer,wafer.ai,US,21,B2B
+Albacore Inc.,albacore.inc,US,18,Industrials
+KERNEL,kernel.sh,US,22,B2B
+Vulcan Technologies,vulcan.ai,US,17,B2B
+Nox Metals,noxmetals.com,US,85,Industrials
+F2,f2.ai,US,15,B2B
+Uplane,uplane.com,US,26,B2B
+Wardstone,wardstone.us,US,15,Industrials
+Sunflower,sunflowerclinic.com,US,15,Healthcare
+Icarus,icarus.one,US,70,Industrials
+Beyond Reach Labs,beyondreachlabs.com,US,15,Industrials
+9 Mothers,9mothers.com,US,35,Industrials
+Human Archive,humanarchive.ai,US,100,Industrials
+Pocket,heypocket.com,US,35,Consumer
+Balance,getbalance.ai,UK,20,B2B
+Vela,tryvela.ai,US,15,B2B
+Hub Labs,hub.xyz,US,50,Industrials
+Synphony,synphony.co,US,15,Industrials
+Amboras,amboras.com,US,18,B2B
+Arzana,arzana.com,US,15,B2B
+Isengard Industries Inc,isengardindustries.com,US,30,Industrials
+Synara,synaraops.com,US,21,B2B
+Perit.AI,perit.ai,US,47,B2B
